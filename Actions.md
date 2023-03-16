@@ -1,5 +1,5 @@
 ```
-//POST /webhook/lead - Customer Was Created/Updated
+//POST /webhook/lead - Customer Was Created
 "Lead": {
     "firstname": {
         "type": "string",
@@ -50,6 +50,8 @@
         "required": "true"    
     }
 }
+
+
 
 //POST /webhook/product - Product was created/updated
 "Product": {
