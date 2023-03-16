@@ -27,7 +27,7 @@
     },
     "medias": [{
         "media": {
-            "type": "Media._ObjectId"
+            "ref": "Media._ObjectId"
         }
     }],
     "collection_id": {
@@ -171,7 +171,7 @@
         "ref": "User._ObjectId",
     }],
     "owner_id": {
-        "type": "User._ObjectId"
+        "ref": "User._ObjectId"
     },
     "origin_address": {
         "type": "string"
