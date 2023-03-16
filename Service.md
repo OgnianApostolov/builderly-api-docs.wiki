@@ -19,7 +19,7 @@
         "type": "string"
     },
     "description": {
-        "ype": "string"
+        "type": "string"
     },
     "bookable": {
         "type": "boolean",
