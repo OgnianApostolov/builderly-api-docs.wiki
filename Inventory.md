@@ -11,7 +11,7 @@
     },
     "quantity": {
         "type": "number",
-        "default": "0"
+        "default": 0
     },
     "sku": {
         "type": "string"
