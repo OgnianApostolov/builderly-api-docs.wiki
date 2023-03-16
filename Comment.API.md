@@ -35,12 +35,12 @@
     }
 }
 ```
-GET /booking - Retrieves a list of bookings
+GET /comment - Retrieves a list of comments
 
-POST /booking - Creates a new booking
+POST /comment - Creates a new comment
 
-GET /booking/id - Retrieves a specific booking user by ID
+GET /comment/id - Retrieves a specific comment by ID
 
-PATCH /booking/id - Updates a specific booking by ID
+PATCH /comment/id - Updates a specific comment by ID
 
-DELETE /booking/id - Deletes a specific booking by ID
+DELETE /comment/id - Deletes a specific comment by ID
