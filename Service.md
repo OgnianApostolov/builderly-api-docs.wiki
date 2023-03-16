@@ -64,7 +64,7 @@
     },
     "time_between_sessions": {
         "type": "number",
-        "default": "0"
+        "default": 0
     },
     "monday": {
         "active": {
@@ -219,7 +219,7 @@
     }
 }
 ```
-GET /service - Retrieves a list of all push services
+GET /service - Retrieves a list of all services
 
 POST /service  - Creates a new service
 
