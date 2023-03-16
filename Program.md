@@ -90,7 +90,7 @@
     },
     "price": {
         "type": "number",
-        "default": "0"
+        "default": 0
     },
     "collection_id": {
         "ref": "Collection._ObjectId",
