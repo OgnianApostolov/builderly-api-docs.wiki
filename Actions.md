@@ -1,6 +1,5 @@
-POST /webhook/lead - Customer Was Created/Updated
-req.body.required
 ```
+POST /webhook/lead - Customer Was Created/Updated
 "Lead": {
     "firstname": {
         "type": "string",
@@ -53,7 +52,7 @@ req.body.required
 }
 
 //POST /webhook/product - Product was created/updated
-{
+"Product": {
     "name": {
         "type": "string",
         "required": "true"
