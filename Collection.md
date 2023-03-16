@@ -26,7 +26,7 @@ GET /collection - Retrieves a list of collections
 
 POST /collection - Creates a new collection
 
-GET /collection/id - Retrieves a specific collection user by ID
+GET /collection/id - Retrieves a specific collection by ID
 
 PATCH /collection/id - Updates a specific collection by ID
 
