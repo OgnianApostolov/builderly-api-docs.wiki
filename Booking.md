@@ -97,7 +97,7 @@ GET /booking - Retrieves a list of bookings
 
 POST /booking - Creates a new booking
 
-GET /booking/id - Retrieves a specific booking user by ID
+GET /booking/id - Retrieves a specific booking by ID
 
 PATCH /booking/id - Updates a specific booking by ID
 
