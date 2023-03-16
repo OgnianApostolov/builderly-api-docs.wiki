@@ -26,7 +26,7 @@
     }
 }
 ```
-GET /media - Retrieves a list of media
+GET /media - Retrieves a list of medias
 
 POST /media - Creates a new media
 
