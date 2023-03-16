@@ -33,7 +33,6 @@
     },
     "owner_id": {
         "ref": "User._id"
-        // required: true, ???
     },
     "collection_id": {
         "ref": "Collection._id"
