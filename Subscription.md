@@ -37,4 +37,4 @@ GET /subscription/id - Retrieves a specific subscription by ID
 
 PATCH /subscription/id - Updates a specific subscription by ID
 
-DELETE /subscription/id - Deletes a subscription service by ID
+DELETE /subscription/id - Deletes a specific subscription by ID
