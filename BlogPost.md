@@ -79,8 +79,8 @@ GET /blogpost - Retrieves a list of blogposts
 
 POST /blogpost - Creates a new blogpost
 
-GET /blogpost/{id} - Retrieves a blogpost user by ID
+GET /blogpost/id - Retrieves a blogpost user by ID
 
-PATCH /blogpost/{id} - Updates a specific blogpost by ID
+PATCH /blogpost/id - Updates a specific blogpost by ID
 
-DELETE /blogpost/{id} - Deletes a specific blogpost by ID
+DELETE /blogpost/id - Deletes a specific blogpost by ID
