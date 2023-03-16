@@ -78,7 +78,7 @@
     },
     "qty": {
         "type": "number",
-        "efault": "1"
+        "default": 1
     },
     "origin_address": {
         "type": "string"
@@ -122,7 +122,7 @@
     },
     "weight": {
         "type": "number",
-        "default": "0"
+        "default": 0
     },
     "reference_id": {
         "type": "string"
