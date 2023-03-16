@@ -1,5 +1,5 @@
 ```
-# POST /webhook/lead - Customer Was Created
+POST /webhook/lead - Customer Was Created
 "Lead": {
     "firstname": {
         "type": "string",
@@ -53,7 +53,7 @@
 
 
 
-# POST /webhook/product - Product was created/updated
+POST /webhook/product - Product was created/updated
 "Product": {
     "name": {
         "type": "string",
