@@ -79,7 +79,7 @@ GET /blogpost - Retrieves a list of blogposts
 
 POST /blogpost - Creates a new blogpost
 
-GET /blogpost/id - Retrieves a blogpost user by ID
+GET /blogpost/id - Retrieves a specific blogpost user by ID
 
 PATCH /blogpost/id - Updates a specific blogpost by ID
 
