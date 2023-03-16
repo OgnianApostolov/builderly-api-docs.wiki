@@ -18,10 +18,10 @@
 ```
 GET /origin_address - Retrieves a list of all origin addresses
 
-POST /origin_address  - Creates a new origin addresses
+POST /origin_address  - Creates a new origin address
 
-GET /origin_address/id - Retrieves a specific origin addresses by ID
+GET /origin_address/id - Retrieves a specific origin address by ID
 
-PATCH /origin_address/id - Updates a specific origin addresses by ID
+PATCH /origin_address/id - Updates a specific origin address by ID
 
-DELETE /origin_address/id - Deletes a specific origin addresses by ID
+DELETE /origin_address/id - Deletes a specific origin address by ID
