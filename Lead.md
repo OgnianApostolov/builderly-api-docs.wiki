@@ -5,7 +5,7 @@
     },
     "seq": { 
         "type": "Number",
-        "default": "0" 
+        "default": 0
     },
     "organization_name": {
         "type": "string"
@@ -83,7 +83,7 @@
     }],
     "lifetime_value": {
         "type": "number",
-        "default": "0"
+        "default": 0
     },
     "last_order_value": {
         "type": "number"
