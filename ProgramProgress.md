@@ -63,7 +63,7 @@
 ```
 GET /program_progress - Retrieves a list of all program_progresses
 
-POST /program_progress  - Creates a new product
+POST /program_progress  - Creates a new program progress
 
 GET /program_progress/id - Retrieves a specific program progress by ID
 
