@@ -73,7 +73,7 @@
     },
     "discount_value": {
         "type": "number",
-        "default": "0"
+        "default": 0
     },
     "finalized": {
         "type": "Boolean",
