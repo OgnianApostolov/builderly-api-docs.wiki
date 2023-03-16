@@ -1,7 +1,7 @@
 POST /webhook/lead - Customer Was Created/Updated
 req.body.required
 ```
-{
+"Lead": {
     "firstname": {
         "type": "string",
         "required": "true"
