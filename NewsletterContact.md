@@ -36,4 +36,4 @@ GET /newsletter_contact /id - Retrieves a specific contact by ID
 
 PATCH /newsletter_contact /id - Updates a specific contact by ID
 
-DELETE /message/id - Deletes a specific message by ID
+DELETE /message/id - Deletes a specific contact by ID
