@@ -41,12 +41,22 @@
     }
 }
 ```
-GET /video - Retrieves a list of all videos
+**`GET /video - Retrieves a list of all videos`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /video  - Creates a new unsubscriber
+**`POST /video  - Creates a new unsubscriber`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /video/id - Retrieves a specific video by ID
+**`GET /video/id - Retrieves a specific video by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /video/id - Updates a specific video by ID
+**`PATCH /video/id - Updates a specific video by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /video/id - Deletes a specific video by ID
+**`DELETE /video/id - Deletes a specific video by ID`**
+**`Success - 200`**
+**`Error - 404`**
