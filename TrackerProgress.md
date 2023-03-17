@@ -20,12 +20,22 @@
     }
 }
 ```
-GET /tracker_progress - Retrieves a list of all tracker progresses
+**`GET /tracker_progress - Retrieves a list of all tracker progresses`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /tracker_progress  - Creates a new tracker_progress
+**`POST /tracker_progress  - Creates a new tracker_progress`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /tracker_progress/id - Retrieves a specific tracker progress by ID
+**`GET /tracker_progress/id - Retrieves a specific tracker progress by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /tracker_progress/id - Updates a specific tracker progress by ID
+**`PATCH /tracker_progress/id - Updates a specific tracker progress by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /tracker_progress/id - Deletes a tracker progress by ID
+**`DELETE /tracker_progress/id - Deletes a tracker progress by ID`**
+**`Success - 200`**
+**`Error - 404`**
