@@ -93,12 +93,22 @@
     }
 }
 ```
-GET /booking - Retrieves a list of bookings
+**`GET /booking - Retrieves a list of bookings`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /booking - Creates a new booking
+**`POST /booking - Creates a new booking`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /booking/id - Retrieves a specific booking by ID
+**`GET /booking/id - Retrieves a specific booking by ID`**
+**`Success - 200 `**
+**`Error - 404`**
 
-PATCH /booking/id - Updates a specific booking by ID
+**`PATCH /booking/id - Updates a specific booking by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /booking/id - Deletes a specific booking by ID
+**`DELETE /booking/id - Deletes a specific booking by ID`**
+**`Success - 200`**
+**`Error - 404`**
