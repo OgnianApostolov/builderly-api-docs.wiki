@@ -29,12 +29,22 @@
     }
 }
 ```
-GET /subscription - Retrieves a list of all subscriptions
+**`GET /subscription - Retrieves a list of all subscriptions`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /subscription  - Creates a new subscription
+**`POST /subscription  - Creates a new subscription`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /subscription/id - Retrieves a specific subscription by ID
+**`GET /subscription/id - Retrieves a specific subscription by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /subscription/id - Updates a specific subscription by ID
+**`PATCH /subscription/id - Updates a specific subscription by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /subscription/id - Deletes a specific subscription by ID
+**`DELETE /subscription/id - Deletes a specific subscription by ID`**
+**`Success - 200`**
+**`Error - 404`**
