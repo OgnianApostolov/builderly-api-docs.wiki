@@ -115,12 +115,22 @@
     }
 }
 ```
-GET /order - Retrieves a list of orders
+**`GET /order - Retrieves a list of orders`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /order  - Creates a new order
+**`POST /order  - Creates a new order`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /order/id - Retrieves a specific order by ID
+**`GET /order/id - Retrieves a specific order by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /order/id - Updates a specific order by ID
+**`PATCH /order/id - Updates a specific order by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /order/id - Deletes a specific order by ID
+**`DELETE /order/id - Deletes a specific order by ID`**
+**`Success - 200`**
+**`Error - 404`**
