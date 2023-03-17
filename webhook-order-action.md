@@ -110,7 +110,7 @@ Error - 400 - Bad request
     "fulfilled": {
         "type": "boolean",
         "required": "true"
-    }
+    },
     "reference_id": {
         "type": "string",
         "required": "true"
