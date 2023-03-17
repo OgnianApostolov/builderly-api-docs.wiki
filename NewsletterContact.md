@@ -28,12 +28,22 @@
     }
 }
 ```
-GET /newsletter_contact - Retrieves a list of contacts
+**`GET /newsletter_contact - Retrieves a list of contacts`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /newsletter_contact  - Creates a new contact
+**`POST /newsletter_contact  - Creates a new contact`**
+**`Success - 20§`**
+**`Error - 400`**
 
-GET /newsletter_contact/id - Retrieves a specific contact by ID
+**`GET /newsletter_contact/id - Retrieves a specific contact by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /newsletter_contact/id - Updates a specific contact by ID
+**`PATCH /newsletter_contact/id - Updates a specific contact by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /message/id - Deletes a specific contact by ID
+**`DELETE /message/id - Deletes a specific contact by ID`**
+**`Success - 200`**
+**`Error - 404`**
