@@ -106,7 +106,7 @@
 **`Success - 200`**
 **`Error - 400`**
 
-`**`POST /lead - Creates a new lead`**
+**`POST /lead - Creates a new lead`**
 **`Success - 201`**
 **`Error - 400`**
 
