@@ -1,4 +1,5 @@
-Authentication is required for most REST API calls.
+# Authentication 
+Basic Authentication is required for most REST API calls.
 
 Create post request to users/login to generate an access token.
 
@@ -11,6 +12,8 @@ error - 400
     "password": "johnspassword123@"
 }
 ```
+## Set headers in your requests
+
 Then include the access token in your header.
 ```
 method: 'ANY'
