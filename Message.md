@@ -38,12 +38,22 @@
     }
 }
 ```
-GET /message - Retrieves a list of messages
+**`GET /message - Retrieves a list of messages`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /message - Creates a new message
+**`POST /message - Creates a new message`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /message/id - Retrieves a specific message by ID
+**`GET /message/id - Retrieves a specific message by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /message/id - Updates a specific message by ID
+**`PATCH /message/id - Updates a specific message by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /message/id - Deletes a specific message by ID
+**`DELETE /message/id - Deletes a specific message by ID`**
+**`Success - 200`**
+**`Error - 404`**
