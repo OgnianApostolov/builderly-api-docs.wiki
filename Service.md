@@ -219,12 +219,22 @@
     }
 }
 ```
-GET /service - Retrieves a list of all services
+**`GET /service - Retrieves a list of all services`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /service  - Creates a new service
+**`POST /service  - Creates a new service`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /service/id - Retrieves a specific service by ID
+**`GET /service/id - Retrieves a specific service by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /service/id - Updates a specific service by ID
+**`PATCH /service/id - Updates a specific service by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /service/id - Deletes a specific service by ID
+**`DELETE /service/id - Deletes a specific service by ID`**
+**`Success - 200`**
+**`Error - 404`**
