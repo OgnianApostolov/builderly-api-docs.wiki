@@ -1,8 +1,6 @@
-POST /webhook/blogpost
-Success - 201 Blogpost was successfully created
-Error - 400 Bad request
+POST /webhook/blogpost | Success - 201 Blogpost was successfully created | Error - 400 Bad request
 
-PATCH /webhook/blogost
+PATCH /webhook/blogpost
 Success - 200 Blogpost was successfully updated
 Error - 400 Bad request
 ```
