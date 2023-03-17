@@ -33,12 +33,22 @@
     }]
 }
 ```
-GET /partner - Retrieves a list of all partners
+**`GET /partner - Retrieves a list of all partners`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /partner  - Creates a new partner
+**`POST /partner  - Creates a new partner`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /partner/id - Retrieves a specific partner by ID
+**`GET /partner/id - Retrieves a specific partner by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /partner/id - Updates a specific partner by ID
+**`PATCH /partner/id - Updates a specific partner by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /partner/id - Deletes a specific partner by ID
+**`DELETE /partner/id - Deletes a specific partner by ID`**
+**`Success - 200`**
+**`Error - 404`**
