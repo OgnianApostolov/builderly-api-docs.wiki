@@ -57,12 +57,4 @@ Error - 400 - Bad request
         "required": "true"    
     }
 }
-
-
-
-DELETE /webhook/lead 
-Success - 200 - Lead was successfully removed
-Error - 500 - Error
-
-Either Product.id or issuing system Product.id
 ```
