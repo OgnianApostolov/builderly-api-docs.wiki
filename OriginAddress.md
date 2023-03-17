@@ -16,12 +16,22 @@
     }
 }
 ```
-GET /origin_address - Retrieves a list of all origin addresses
+**`GET /origin_address - Retrieves a list of all origin addresses`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /origin_address  - Creates a new origin address
+**`POST /origin_address  - Creates a new origin address`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /origin_address/id - Retrieves a specific origin address by ID
+**`GET /origin_address/id - Retrieves a specific origin address by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /origin_address/id - Updates a specific origin address by ID
+**`PATCH /origin_address/id - Updates a specific origin address by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /origin_address/id - Deletes a specific origin address by ID
+**`DELETE /origin_address/id - Deletes a specific origin address by ID`**
+**`Success - 200`**
+**`Error - 404`**
