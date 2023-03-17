@@ -24,12 +24,22 @@
     }
 }
 ```
-GET /voucher - Retrieves a list of all vouchers
+**`GET /voucher - Retrieves a list of all vouchers`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /voucher  - Creates a new voucher
+**`POST /voucher  - Creates a new voucher`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /voucher/id - Retrieves a specific voucher by ID
+**`GET /voucher/id - Retrieves a specific voucher by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /voucher/id - Updates a specific voucher by ID
+**`PATCH /voucher/id - Updates a specific voucher by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /voucher/id - Deletes a specific voucher by ID
+**`DELETE /voucher/id - Deletes a specific voucher by ID`**
+**`Success - 200`**
+**`Error - 404`**
