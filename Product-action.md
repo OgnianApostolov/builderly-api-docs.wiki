@@ -1,11 +1,11 @@
 ```
 POST /webhook/product - Product was created
-Success -
-Error -
+Success - 201
+Error - 400
 
 PATCH /webhook/product - Product was updated
-Success - 
-Error - 
+Success - 200
+Error - 400
 
 "Product": {
     "name": {
