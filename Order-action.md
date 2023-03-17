@@ -1,10 +1,10 @@
 ```
 POST /webhook/order
-Success - 201 - Order was created successfully
+Success - 201 - Order was successfully created
 Error - 400 - Bad request
 
 PATCH /webhook/order
-Sucess - 200 - Order was updated successfully
+Success - 200 - Order was successfully updated
 Error - 400 - Bad request
 
 {
