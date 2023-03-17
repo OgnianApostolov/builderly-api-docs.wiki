@@ -65,4 +65,10 @@ Success - 200 - Product was successfully removed
 Error - 500 - Error
 
 Either Product.id or issuing system Product.id
+{
+    "reference_id": {
+        "type": "string",
+        "required": "true"
+    }
+}
 ```
