@@ -34,12 +34,22 @@
     }
 }
 ```
-GET /form - Retrieves a list of forms
+**`GET /form - Retrieves a list of forms`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /form - Creates a new form
+**`POST /form - Creates a new form`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /form/id - Retrieves a specific form by ID
+**`GET /form/id - Retrieves a specific form by ID`**
+**`Success - 200 `**
+**`Error - 404`**
 
-PATCH /form/id - Updates a specific form by ID
+**`PATCH /form/id - Updates a specific form by ID`**
+**`Success - 200 `**
+**`Error - 404`**
 
-DELETE /form/id - Deletes a specific form by ID
+**`DELETE /form/id - Deletes a specific form by ID`**
+**`Success - 200 `**
+**`Error - 404`**
