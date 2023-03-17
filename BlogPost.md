@@ -1,4 +1,4 @@
-# The BlogPost Model object
+# BlogPost object
 ```
 {
     "_id": {
@@ -76,9 +76,10 @@
 ```
 # Methods
 
-**`GET /blogpost - Retrieves a list of blogposts`**
-**`Success - 200`**
-**`Error - 400`**
+### **`GET /blogpost - Retrieves a list of blogposts`**
+Response statuses
+<br>`Success - 200`
+<br>`Error - 400`
 
 **`POST /blogpost - Creates a new blogpost`**
 **`Success - 201`**
