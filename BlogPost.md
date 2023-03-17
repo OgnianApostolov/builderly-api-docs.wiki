@@ -1,4 +1,4 @@
-# BlogPost object
+# Model
 ```
 {
     "_id": {
