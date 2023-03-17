@@ -1,4 +1,3 @@
-```
 POST /webhook/blogpost
 Success - 201 Blogpost was successfully created
 Error - 400 Bad request
@@ -6,7 +5,7 @@ Error - 400 Bad request
 PATCH /webhook/blogost
 Success - 200 Blogpost was successfully updated
 Error - 400 Bad request
-
+```
 {
     "title": {
         "type": "string",
