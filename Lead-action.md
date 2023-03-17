@@ -1,9 +1,9 @@
 ```
-POST /webhook/lead - Customer Was Created
+POST /webhook/lead
 Success - 201 - Lead was successfully created
 Error - 400 - Bad request
 
-PATCH /webook/lead - Customer Was Updated
+PATCH /webook/lead
 Success - 200 - Lead was successfully updated
 Error - 400 - Bad request
 
@@ -57,4 +57,12 @@ Error - 400 - Bad request
         "required": "true"    
     }
 }
+
+
+
+DELETE /webhook/lead 
+Success - 200 - Lead was successfully removed
+Error - 500 - Error
+
+Either Product.id or issuing system Product.id
 ```
