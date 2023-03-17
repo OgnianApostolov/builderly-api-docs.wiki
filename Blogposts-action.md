@@ -1,7 +1,12 @@
-POST /webhook/blogpost | Success - 201 Blogpost was successfully created | Error - 400 Bad request
-
-PATCH /webhook/blogpost | Success - 200 Blogpost was successfully updated | Error - 400 Bad request
 ```
+POST /webhook/blogpost
+Success - 201 Blogpost was successfully created
+Error - 400 Bad request
+
+PATCH /webhook/blogpost
+Success - 200 Blogpost was successfully updated
+Error - 400 Bad request
+
 {
     "title": {
         "type": "string",
@@ -32,7 +37,10 @@ PATCH /webhook/blogpost | Success - 200 Blogpost was successfully updated | Erro
         "required": "true"
     }
 }
-```
-DELETE /webhook/blogpost | Success - 200 - Product was successfully removed | Error - 500 - Error
+
+DELETE /webhook/blogpost
+Success - 200 - Product was successfully removed
+Error - 500 - Error
 
 Either Blogpost.id or issuing system Blogpost.id
+```
