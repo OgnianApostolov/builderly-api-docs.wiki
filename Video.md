@@ -45,7 +45,7 @@
 **`Success - 200`**
 **`Error - 400`**
 
-**`POST /video  - Creates a new unsubscriber`**
+**`POST /video  - Creates a new video`**
 **`Success - 201`**
 **`Error - 400`**
 
