@@ -55,4 +55,14 @@ Error - 400 - Bad request
         "required": "true"
     }
 }
+
+
+
+
+
+DELETE /webhook/product
+Success - 200 - Product was successfully removed
+Error - 500 - Error
+
+Either Product.id or issuing system Product.id
 ```
