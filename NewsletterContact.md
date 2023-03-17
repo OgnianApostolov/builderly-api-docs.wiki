@@ -28,22 +28,22 @@
     }
 }
 ```
-**`GET /newsletter_contact - Retrieves a list of contacts`**
+**`GET /newsletter_contact - Retrieves a list of newsletters`**
 **`Success - 200`**
 **`Error - 400`**
 
-**`POST /newsletter_contact  - Creates a new contact`**
-**`Success - 20§`**
+**`POST /newsletter_contact  - Creates a new newsletter`**
+**`Success - 200`**
 **`Error - 400`**
 
-**`GET /newsletter_contact/id - Retrieves a specific contact by ID`**
+**`GET /newsletter_contact/id - Retrieves a specific newsletter by ID`**
 **`Success - 200`**
 **`Error - 404`**
 
-**`PATCH /newsletter_contact/id - Updates a specific contact by ID`**
+**`PATCH /newsletter_contact/id - Updates a specific newsletter by ID`**
 **`Success - 200`**
 **`Error - 404`**
 
-**`DELETE /message/id - Deletes a specific contact by ID`**
+**`DELETE /newsletter_contact/id - Deletes a specific newsletter by ID`**
 **`Success - 200`**
 **`Error - 404`**
