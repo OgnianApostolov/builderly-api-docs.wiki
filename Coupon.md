@@ -66,12 +66,23 @@
     }
 }
 ```
-GET /coupon - Retrieves a list of coupons
+**`GET /coupon - Retrieves a list of coupons`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /coupon - Creates a new coupon
+**`POST /coupon - Creates a new coupon`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /coupon/id - Retrieves a specific coupon by ID
+**`GET /coupon/id - Retrieves a specific coupon by ID`**
+**`Success - 200 `**
+**`Error - 404`**
 
-PATCH /coupon/id - Updates a specific coupon by ID
+**`PATCH /coupon/id - Updates a specific coupon by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /coupon/id - Deletes a specific coupon by ID
+**`DELETE /coupon/id - Deletes a specific coupon by ID`**
+**`Success - 200`**
+**`Error - 404`**
+
