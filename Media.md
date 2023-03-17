@@ -26,12 +26,22 @@
     }
 }
 ```
-GET /media - Retrieves a list of medias
+**`GET /media - Retrieves a list of medias`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /media - Creates a new media
+**`POST /media - Creates a new media`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /media/id - Retrieves a specific media by ID
+**`GET /media/id - Retrieves a specific media by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /media/id - Updates a specific media by ID
+**`PATCH /media/id - Updates a specific media by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /media/id - Deletes a specific media by ID
+**`DELETE /media/id - Deletes a specific media by ID`**
+**`Success - 200`**
+**`Error - 404`**
