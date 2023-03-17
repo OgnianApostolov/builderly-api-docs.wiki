@@ -61,12 +61,22 @@
     }
 }
 ```
-GET /program_progress - Retrieves a list of all program_progresses
+**`GET /program_progress - Retrieves a list of all program_progresses`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /program_progress  - Creates a new program progress
+**`POST /program_progress  - Creates a new program progress`**
+**`Success - 201`**
+**`Error - 404`**
 
-GET /program_progress/id - Retrieves a specific program progress by ID
+**`GET /program_progress/id - Retrieves a specific program progress by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /program_progress/id - Updates a specific program progress by ID
+**`PATCH /program_progress/id - Updates a specific program progress by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /program_progress/id - Deletes a specific program progress by ID
+**`DELETE /program_progress/id - Deletes a specific program progress by ID`**
+**`Success - 200`**
+**`Error - 404`**
