@@ -76,23 +76,37 @@
 ```
 # Methods
 
-### **`GET /blogpost - Retrieves a list of blogposts`**
-Response statuses
-<br>`Success - 200`
-<br>`Error - 400`
+### Retrieve multiple
+**`GET /blogposts?ionic=true`**
+<br>`Success - status 200`
+```
+{
+    title: 'blogposts',
+    blogposts,
+    collection,
+    additionalFieldsLocales,
+    page_title: capitalize(page_title),
+    filters
+}
+```
+<br>`Error - status 400 - { error.message }`
 
-**`POST /blogpost - Creates a new blogpost`**
+Query parameters:
+* sortBy
+<br>`createdAt:-1` (most recent) or `createdAt:1` (least recent)
+
+**`POST /blogposts - Creates a new blogpost`**
 **`Success - 201`**
 **`Error - 400`**
 
-**`GET /blogpost/id - Retrieves a specific blogpost by ID`**
+**`GET /blogposts/id - Retrieves a specific blogpost by ID`**
 **`Success - 200 `**
 **`Error - 404`**
 
-**`PATCH /blogpost/id - Updates a specific blogpost by ID`**
+**`PATCH /blogposts/id - Updates a specific blogpost by ID`**
 **`Success - 200`**
 **`Error - 404`**
 
-**`DELETE /blogpost/id - Deletes a specific blogpost by ID`**
+**`DELETE /blogposts/id - Deletes a specific blogpost by ID`**
 **`Success - 200`**
 **`Error - 404`**
