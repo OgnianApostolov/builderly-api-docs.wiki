@@ -3,10 +3,6 @@ POST /webhook/order
 Success - 201 - Order was successfully created
 Error - 400 - Bad request
 
-PATCH /webhook/order
-Success - 200 - Order was successfully updated
-Error - 400 - Bad request
-
 {
     "firstname": {
         "type": "string",
@@ -98,6 +94,23 @@ Error - 400 - Bad request
         "type": "string",
         "required": "true"
     },
+    "reference_id": {
+        "type": "string",
+        "required": "true"
+    }
+}
+
+
+
+PATCH /webhook/fulfill-order
+Success - 200 - Order was successfully updated
+Error - 400 - Bad request
+
+{
+    "fulfilled": {
+        "type": "boolean",
+        "required": "true"
+    }
     "reference_id": {
         "type": "string",
         "required": "true"
