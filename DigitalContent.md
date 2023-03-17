@@ -23,12 +23,22 @@
     }
 }
 ```
-GET /digital_content - Retrieves a list of digital contents
+**`GET /digital_content - Retrieves a list of digital contents`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /digital_content - Creates a new digital content
+**`POST /digital_content - Creates a new digital content`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /digital_content/id - Retrieves a specific digital content by ID
+**`GET /digital_content/id - Retrieves a specific digital content by ID`**
+**`Success - 200 `**
+**`Error - 404`**
 
-PATCH /digital_content/id - Updates a specific digital content by ID
+**`PATCH /digital_content/id - Updates a specific digital content by ID`**
+**`Success - 200 `**
+**`Error - 404`**
 
-DELETE /digital_content/id - Deletes a specific digital content by ID
+**`DELETE /digital_content/id - Deletes a specific digital content by ID`**
+**`Success - 200 `**
+**`Error - 404`**
