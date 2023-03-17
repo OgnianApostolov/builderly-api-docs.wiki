@@ -125,12 +125,22 @@
     }
 }
 ```
-GET /program - Retrieves a list of all programs
+**`GET /program - Retrieves a list of all programs`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /program  - Creates a new program
+**`POST /program  - Creates a new program`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /program/id - Retrieves a specific program by ID
+**`GET /program/id - Retrieves a specific program by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /program/id - Updates a specific program by ID
+**`PATCH /program/id - Updates a specific program by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /program/id - Deletes a specific program by ID
+**`DELETE /program/id - Deletes a specific program by ID`**
+**`Success - 200`**
+**`Error - 404`**
