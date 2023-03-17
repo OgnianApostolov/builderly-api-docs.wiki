@@ -76,8 +76,8 @@
 ```
 # Methods
 
-### Retrieve multiple
-**`GET /blogposts?ionic=true`**
+## Retrieve multiple
+### **`GET /blogposts?ionic=true`**
 <br>`Success - status 200`
 ```
 {
