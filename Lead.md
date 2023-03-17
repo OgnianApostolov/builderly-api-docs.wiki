@@ -102,22 +102,22 @@
     }
 }
 ```
-`**GET /lead - Retrieves a list of leads**`
+**`GET /lead - Retrieves a list of leads`**
 **`Success - 200`**
 **`Error - 400`**
 
-`**POST /lead - Creates a new lead**`
+`**`POST /lead - Creates a new lead`**
 **`Success - 201`**
 **`Error - 400`**
 
-`**GET /lead/id - Retrieves a specific lead by ID**`
+**`GET /lead/id - Retrieves a specific lead by ID`**
 **`Success - 200`**
 **`Error - 404`**
 
-`**PATCH /lead/id - Updates a specific lead by ID**`
+**`PATCH /lead/id - Updates a specific lead by ID`**
 **`Success - 200`**
 **`Error - 404`**
 
-`**DELETE /lead/id - Deletes a specific lead by ID**`
+**`DELETE /lead/id - Deletes a specific lead by ID`**
 **`Success - 200`**
 **`Error - 404`**
