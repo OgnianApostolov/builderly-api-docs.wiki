@@ -22,12 +22,22 @@
     }]
 }
 ```
-GET /collection - Retrieves a list of collections
+**`GET /collection - Retrieves a list of collections`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /collection - Creates a new collection
+**`POST /collection - Creates a new collection`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /collection/id - Retrieves a specific collection by ID
+**`GET /collection/id - Retrieves a specific collection by ID`**
+**`Success - 200 `**
+**`Error - 404`**
 
-PATCH /collection/id - Updates a specific collection by ID
+**`PATCH /collection/id - Updates a specific collection by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /collection/id - Deletes a specific collection by ID
+**`DELETE /collection/id - Deletes a specific collection by ID`**
+**`Success - 200`**
+**`Error - 404`**
