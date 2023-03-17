@@ -74,6 +74,7 @@
     }
 }
 ```
+# Methods
 
 **`GET /blogpost - Retrieves a list of blogposts`**
 **`Success - 200`**
