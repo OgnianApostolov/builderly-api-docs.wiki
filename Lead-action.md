@@ -1,11 +1,11 @@
 ```
 POST /webhook/lead - Customer Was Created
-Success - 201
-Error - 400
+Success - 201 - Lead was successfully created
+Error - 400 - Bad request
 
 PATCH /webook/lead - Customer Was Updated
-Success -   
-Error -
+Success - 200 - Lead was successfully updated
+Error - 400 - Bad request
 
 "Lead": {
     "firstname": {
