@@ -77,23 +77,40 @@
 # Methods
 
 ## Retrieve multiple
-### **`GET /blogposts?ionic=true`**
+<br>
+**`GET /blogposts?ionic=true`**
+
+**Responses**
 <br>`Success - status 200`
 ```
-{
-    title: 'blogposts',
+[{
+    title,
     blogposts,
     collection,
     additionalFieldsLocales,
-    page_title: capitalize(page_title),
+    page_title,
     filters
+}]
+```
+`Error - status 400`
+```
+{
+    error_message
 }
 ```
-<br>`Error - status 400 - { error.message }`
 
 Query parameters:
 * sortBy
-<br>`createdAt:-1` (most recent) or `createdAt:1` (least recent)
+<br>`createdAt:-1` (most recent) - used by default
+<br>`createdAt:1` (least recent)
+<br>`custom_1:-1` (custom_field_1 by ascending)
+<br>`custom_1:1` (custom_field_1 by descending)
+<br>`custom_2:-1` (custom_field_2 by ascending)
+<br>`custom_2:1` (custom_field_2 by descending)
+<br>`custom_3:-1` (custom_field_3 by ascending)
+<br>`custom_3:1` (custom_field_3 by descending)
+* collection
+<br> `blogpost/your-blog-collection-name` (example: "`collection=blogpost/News`")
 
 **`POST /blogposts - Creates a new blogpost`**
 **`Success - 201`**
