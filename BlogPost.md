@@ -74,22 +74,22 @@
 }
 ```
 
-`GET /blogpost - Retrieves a list of blogposts`
-`Success - 200`
-`Error - 400`
+**`GET /blogpost - Retrieves a list of blogposts`**
+**`Success - 200`**
+**`Error - 400`**
 
-`POST /blogpost - Creates a new blogpost`
-`Success - 201`
-`Error - 400`
+**`POST /blogpost - Creates a new blogpost`**
+**`Success - 201`**
+**`Error - 400`**
 
-`GET /blogpost/id - Retrieves a specific blogpost by ID`
-`Success - 200 `
-`Error - 404`
+**`GET /blogpost/id - Retrieves a specific blogpost by ID`**
+**`Success - 200 `**
+**`Error - 404`**
 
-`PATCH /blogpost/id - Updates a specific blogpost by ID`
-`Success - 200`
-`Error - 404`
+**`PATCH /blogpost/id - Updates a specific blogpost by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-`DELETE /blogpost/id - Deletes a specific blogpost by ID`
-`Success - 200`
-`Error - 404`
+**`DELETE /blogpost/id - Deletes a specific blogpost by ID`**
+**`Success - 200`**
+**`Error - 404`**
