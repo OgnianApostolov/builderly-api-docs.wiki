@@ -10,12 +10,22 @@
     }
 }
 ```
-GET /unsubscribed - Retrieves a list of all unsubscribers
+**`GET /unsubscribed - Retrieves a list of all unsubscribers`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /unsubscribed  - Creates a new unsubscriber
+**`POST /unsubscribed  - Creates a new unsubscriber`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /unsubscribed/id - Retrieves a specific unsubscriber by ID
+**`GET /unsubscribed/id - Retrieves a specific unsubscriber by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /unsubscribed/id - Updates a specific unsubscriber by ID
+**`PATCH /unsubscribed/id - Updates a specific unsubscriber by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /unsubscribed/id - Deletes a specific unsubscriber by ID
+**`DELETE /unsubscribed/id - Deletes a specific unsubscriber by ID`**
+**`Success - 200`**
+**`Error - 404`**
