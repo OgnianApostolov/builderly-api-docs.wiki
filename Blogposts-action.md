@@ -33,8 +33,6 @@ PATCH /webhook/blogpost | Success - 200 Blogpost was successfully updated | Erro
     }
 }
 ```
-DELETE /webhook/blogpost
-Success - 200 - Product was successfully removed
-Error - 500 - Error
+DELETE /webhook/blogpost | Success - 200 - Product was successfully removed | Error - 500 - Error
 
 Either Blogpost.id or issuing system Blogpost.id
