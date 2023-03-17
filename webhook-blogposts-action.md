@@ -43,4 +43,10 @@ Success - 200 - Product was successfully removed
 Error - 500 - Error
 
 Either Blogpost.id or issuing system Blogpost.id
+{
+     "reference_id": {
+        "type": "string",
+        "required": "true"
+    }
+}
 ```
