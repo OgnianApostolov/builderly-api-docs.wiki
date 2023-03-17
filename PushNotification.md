@@ -24,12 +24,22 @@
     }
 }
 ```
-GET /push_notification - Retrieves a list of all push notifications
+**`GET /push_notification - Retrieves a list of all push notifications`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /push_notification  - Creates a new push notification
+**`POST /push_notification  - Creates a new push notification`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /push_notification/id - Retrieves a specific push notification by ID
+**`GET /push_notification/id - Retrieves a specific push notification by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /push_notification/id - Updates a specific push notification by ID
+**`PATCH /push_notification/id - Updates a specific push notification by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /push_notification/id - Deletes a specific push notification by ID
+**`DELETE /push_notification/id - Deletes a specific push notification by ID`**
+**`Success - 200`**
+**`Error - 404`**
