@@ -47,12 +47,22 @@
     }
 }
 ```
-GET /inventory - Retrieves a list of inventories
+**`GET /inventory - Retrieves a list of inventories`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /inventory - Creates a new inventory
+**`POST /inventory - Creates a new inventory`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /inventory/id - Retrieves a specific inventory by ID
+**`GET /inventory/id - Retrieves a specific inventory by ID`**
+**`Success - 200 `**
+**`Error - 404`**
 
-PATCH /inventory/id - Updates a specific inventory by ID
+**`PATCH /inventory/id - Updates a specific inventory by ID`**
+**`Success - 200 `**
+**`Error - 404`**
 
-DELETE /inventory/id - Deletes a specific inventory by ID
+**`DELETE /inventory/id - Deletes a specific inventory by ID`**
+**`Success - 200 `**
+**`Error - 404`**
