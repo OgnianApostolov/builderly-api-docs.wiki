@@ -35,12 +35,22 @@
     }
 }
 ```
-GET /comment - Retrieves a list of comments
+**`GET /comment - Retrieves a list of comments`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /comment - Creates a new comment
+**`POST /comment - Creates a new comment`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /comment/id - Retrieves a specific comment by ID
+**`GET /comment/id - Retrieves a specific comment by ID`**
+**`Success - 200 `**
+**`Error - 404`**
 
-PATCH /comment/id - Updates a specific comment by ID
+**`PATCH /comment/id - Updates a specific comment by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /comment/id - Deletes a specific comment by ID
+**`DELETE /comment/id - Deletes a specific comment by ID`**
+**`Success - 200`**
+**`Error - 404`**
