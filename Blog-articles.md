@@ -77,7 +77,7 @@
 # Methods
 
 ## Retrieve multiple
-<br>
+
 **`GET /blogposts?ionic=true`**
 
 **Responses**
@@ -110,7 +110,15 @@ Query parameters:
 <br>`custom_3:-1` (custom_field_3 by ascending)
 <br>`custom_3:1` (custom_field_3 by descending)
 * collection
-<br> `blogpost/your-blog-collection-name` (example: "`collection=blogpost/News`")
+<br> `blogpost/{{your-blog-collection-name}}` 
+* Example usages: 
+<br> `/blogposts?ionic=true&collection=blogpost/News&sortBy=createdAt:-1` - Get blog articles from collection "News" and sort by newest.
+<br> `/blogposts?ionic=true` - Get all blog articles
+
+<br>
+
+## Create new
+<br>
 
 **`POST /blogposts - Creates a new blogpost`**
 **`Success - 201`**
