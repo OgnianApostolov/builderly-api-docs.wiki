@@ -138,12 +138,22 @@
     }
 }
 ```
-GET /product - Retrieves a list of all products
+**`GET /product - Retrieves a list of all products`**
+**`Success - 200`**
+**`Error - 400`**
 
-POST /product  - Creates a new product
+**`POST /product  - Creates a new product`**
+**`Success - 201`**
+**`Error - 400`**
 
-GET /product/id - Retrieves a specific product by ID
+**`GET /product/id - Retrieves a specific product by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-PATCH /product/id - Updates a specific product by ID
+**`PATCH /product/id - Updates a specific product by ID`**
+**`Success - 200`**
+**`Error - 404`**
 
-DELETE /product/id - Deletes a specific product by ID
+**`DELETE /product/id - Deletes a specific product by ID`**
+**`Success - 200`**
+**`Error - 404`**
