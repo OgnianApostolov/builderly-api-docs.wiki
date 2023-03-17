@@ -1,7 +1,7 @@
 ```
 POST /webhook/lead - Customer Was Created
-Success - 
-Error -
+Success - 201
+Error - 400
 
 PATCH /webook/lead - Customer Was Updated
 Success -   
