@@ -18,7 +18,7 @@ Then include the access token in your header.
 ```
 method: 'ANY'
 {
-    uri: 'https://{{your-builderly-domain}}/users/login',
+    uri: 'https://{{your-builderly-domain}}/{{endpoint}}',
     headers: {
         'Authorization': 'Bearer ' + token
     },
