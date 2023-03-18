@@ -14,21 +14,43 @@ error - 400
 ```
 ## Set the auth header in your request
 
-**`POST /webhook-auth`**
+Then include the access token in your header.
+```
+method: 'POST'
+{
+    uri: 'https://{{your-builderly-domain}}/webhook-auth',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
 
 **Responses**
 <br>`Success - status 201`
 ```
-{ token }
+{ api_token }
 ```
 `Error - status 400`
 ```
 { error_message }
 ```
 
-Example usage:
-<br> `/blogposts?ionic=true&collection=blogpost/News&sortBy=createdAt:-1` - Get blog articles from collection "News" and sort by newest.
-<br> `/blogposts?ionic=true` - Get all blog articles
+## Set the X-API-TOKEN header in your requests
+
+Then include the api token in your header.
+```
+method: 'ANY'
+{
+    uri: 'https://{{your-builderly-domain}}/webhook/{{action}}',
+    headers: {
+        'X-API-TOKEN': api_token
+    },
+    json: true,
+    body: {}
+}
+```
 
 <br>
 
