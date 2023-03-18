@@ -12,18 +12,24 @@ error - 400
     "password": "johnspassword123@"
 }
 ```
-## Set headers in your requests
+## Set the auth header in your request
 
-Then include the access token in your header.
+**`POST /webhook-auth`**
+
+**Responses**
+<br>`Success - status 201`
 ```
-method: 'ANY'
-{
-    uri: 'https://{{your-builderly-domain}}/users/login',
-    headers: {
-        'Authorization': 'Bearer ' + token
-    },
-    json: true,
-    body: Model.body
-}
+{ token }
 ```
-Keep in mind, some endpoints require admin privileges which can be set inside Builderly's admin dashboard.
+`Error - status 400`
+```
+{ error_message }
+```
+
+Example usage:
+<br> `/blogposts?ionic=true&collection=blogpost/News&sortBy=createdAt:-1` - Get blog articles from collection "News" and sort by newest.
+<br> `/blogposts?ionic=true` - Get all blog articles
+
+<br>
+
+Keep in mind, this endpoint requires admin privileges which can be set inside Builderly's admin dashboard.
