@@ -125,7 +125,7 @@ method: 'GET'
 ```
 method: 'PATCH'
 {
-    uri: 'https://{{your-builderly-domain}}/blogposts/{{blogpost._id}}?ionic=true',
+    uri: 'https://{{your-builderly-domain}}/collections/{{collection._id}}?ionic=true',
     headers: {
         'Authorization': 'Bearer ' + token
     },
