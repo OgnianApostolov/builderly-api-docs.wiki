@@ -127,7 +127,7 @@ method: 'POST'
 ```
 method: 'GET'
 {
-    uri: 'https://{{your-builderly-domain}}/bookings?ionic=true',
+    uri: 'https://{{your-builderly-domain}}/bookings',
     headers: {
         'Authorization': 'Bearer ' + token
     },
@@ -139,13 +139,7 @@ method: 'GET'
 **Responses**
 <br>`Success - status 200`
 ```
-[{
-    finalized,
-    zip_code:
-    country,
-    city,
-    address
-}]
+[booking]
 ```
 `Error - status 500`
 ```
@@ -155,7 +149,7 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/bookings?ionic=true` - Get all booking articles
+<br> `/bookings` - Get all booking articles
 
 <br>
 
