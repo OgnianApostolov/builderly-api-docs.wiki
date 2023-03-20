@@ -93,3 +93,158 @@ Booking booking = {
     }
 }
 ```
+# Methods
+
+
+## Create new
+<br>
+
+**`POST /bookings?ionic=true`** req.body required
+```
+method: 'POST'
+{
+    url: 'https://{{your-builderly-domain}}/bookings',
+    headers: {},
+    json: true,
+    body: booking
+}
+```
+**Responses**
+<br>`Success - status 201`
+```
+{booking.id}
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+
+## Retrieve multiple
+
+**`GET /bookings`**
+```
+method: 'GET'
+{
+    uri: 'https://{{your-builderly-domain}}/bookings?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+[{
+    finalized,
+    zip_code:
+    country,
+    city,
+    address
+}]
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/bookings?ionic=true` - Get all booking articles
+
+<br>
+
+
+## Retrieve single
+
+**`GET /my_bookings/:id`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/my_bookings/{{booking._id}}',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{Rendered HTML page}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/bookings/my_bookings/:id` - Retrives a specific booking
+
+## Update single
+
+**`PATCH /bookings/:id`** req.params.id && req.body required
+```
+method: 'PATCH'
+{
+    url: 'https://{{your-builderly-domain}}/bookings/{{booking._id}}',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: booking
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ booking }
+```
+`Error - status 400`
+```
+{
+    error: "Invalid updates"
+}
+```
+`Not found - status 404`
+```
+{}
+```
+
+## Delete single
+**`DELETE /bookings/:id?ionic=true`**
+```
+method: 'DELETE'
+{
+    uri: 'https://{{your-builderly-domain}}/bookings/{{booking._id}},
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ booking }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
