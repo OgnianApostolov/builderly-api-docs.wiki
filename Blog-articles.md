@@ -159,7 +159,7 @@ Query parameters:
 
 ## Retrieve single
 
-**`GET /{{blogposts/blopost.url}}?ionic=true`**
+**`GET /blogposts/:url?ionic=true`**
 ```
 method: 'GET'
 {
@@ -200,17 +200,15 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/blogposts/{{blogpost.url}}?ionic=true` - Updates a specific blogpost
+<br> `/blogposts/my-blog-article?ionic=true` - Retrives a specific blogpost
 
-<br>
+## Update single
 
-## Updates single
-
-**`PATCH /blogposts/{{blogpost.id}}/ionic=true`**
+**`PATCH /blogposts/:id?ionic=true`**
 ```
 method: 'PATCH'
 {
-    uri: 'https://{{your-builderly-domain}}/blogposts/{{blogpost.id}}?ionic=true',
+    uri: 'https://{{your-builderly-domain}}/blogposts/{{blogpost._id}}?ionic=true',
     headers: {},
     json: true,
     body: {}
@@ -229,18 +227,12 @@ method: 'PATCH'
 }
 ```
 
-* Example usages: 
-<br> `/blogposts/{{blogpost.url}}?ionic=true` - Updates a specific blogpost
-
-<br>
-
-
 ## Delete single
-**`DELETE {{blogpost.url}}?ionic=true`**
+**`DELETE /blogposts/:id?ionic=true`**
 ```
 method: 'DELETE'
 {
-    uri: 'https://{{your-builderly-domain}}/blogposts?ionic=true',
+    uri: 'https://{{your-builderly-domain}}/blogposts/{{blogpost._id}}?ionic=true',
     headers: {},
     json: true,
     body: {}
@@ -258,7 +250,3 @@ method: 'DELETE'
     error_message
 }
 ```
-* Example usages: 
-<br> `/blogposts/{{blogpost.url}}?ionic=true?ionic=true` - Deletes a specific blogpost by URL
-
-<br>
