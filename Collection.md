@@ -32,7 +32,7 @@ Collection collection {
 ```
 method: 'POST'
 {
-    uri: 'https://{{your-builderly-domain}}/collections',
+    url: 'https://{{your-builderly-domain}}/collections',
     headers: {
         'Authorization': 'Bearer ' + token
     },
@@ -55,11 +55,11 @@ method: 'POST'
 
 ## Retrieve multiple
 
-**`GET /collections?ionic=true`**
+**`GET /collections`**
 ```
 method: 'GET'
 {
-    uri: 'https://{{your-builderly-domain}}/collections?ionic=true',
+    url: 'https://{{your-builderly-domain}}/collections',
     headers: {},
     json: true,
     body: {}
@@ -69,9 +69,7 @@ method: 'GET'
 **Responses**
 <br>`Success - status 200`
 ```
-[{
-    {collections}
-}]
+[collections]
 ```
 `Error - status 500`
 ```
@@ -84,14 +82,14 @@ method: 'GET'
 
 ## Retrieve single
 
-**`GET /collections/:id?ionic=true`**
+**`GET /collections/:id`**
 ```
 method: 'GET'
 {
-    uri: 'https://{{your-builderly-domain}}/collections/{{collecltion._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/collections/{{collecltion._id}}',
     headers: {},
     json: true,
-    body: {collection}
+    body: collection
 }
 ```
 
@@ -99,7 +97,7 @@ method: 'GET'
 <br>`Success - status 200`
 ```
 {
-    {collection}
+    collection
 }
 ```
 `Not found - status 404`
@@ -114,15 +112,15 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/collections/collection._id?ionic=true` - Retrieve a specific collection
+<br> `/collections/collection._id` - Retrieve a specific collection
 
 ## Update single
 
-**`PATCH /collections/:id?ionic=true`**
+**`PATCH /collections/:id`**
 ```
 method: 'PATCH'
 {
-    uri: 'https://{{your-builderly-domain}}/collections/{{collection._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/collections/{{collection._id}}',
     headers: {
         'Authorization': 'Bearer ' + token
     },
@@ -148,11 +146,11 @@ method: 'PATCH'
 ```
 
 ## Delete single
-**`DELETE /collections/:id?ionic=true`**
+**`DELETE /collections/:id`**
 ```
 method: 'DELETE'
 {
-    uri: 'https://{{your-builderly-domain}}/collections/{{collection._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/collections/{{collection._id}}',
     headers: {
         'Authorization': 'Bearer ' + token
     },
