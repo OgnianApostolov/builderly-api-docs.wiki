@@ -117,7 +117,7 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/blogposts/my-blog-article?ionic=true` - Retrives a specific blogpost
+<br> `/collections/collection._id?ionic=true` - Retrieve a specific collection
 
 ## Update single
 
