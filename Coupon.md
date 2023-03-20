@@ -99,11 +99,11 @@ method: 'POST'
 
 ## Retrieve multiple
 
-**`GET /coupons?ionic=true`**
+**`GET /coupons`**
 ```
 method: 'GET'
 {
-    url: 'https://{{your-builderly-domain}}/coupons?ionic=true',
+    url: 'https://{{your-builderly-domain}}/coupons',
     headers: {},
     json: true,
     body: {}
@@ -113,7 +113,7 @@ method: 'GET'
 **Responses**
 <br>`Success - status 200`
 ```
-[{ coupons }]
+[coupons]
 ```
 `Error - status 500`
 ```
@@ -123,18 +123,18 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/comments?ionic=true` - Get all comments
+<br> `/comments` - Get all comments
 
 <br>
 
 
 ## Retrieve single
 
-**`GET /coupons/:url?ionic=true`**
+**`GET /coupons/:url`**
 ```
 method: 'GET'
 {
-    url: 'https://{{your-builderly-domain}}/coupons/{{coupons._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/coupons/{{coupons._id}}',
     headers: {},
     json: true,
     body: {}
@@ -158,15 +158,15 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/coupons/:url?ionic=true` - Retrives a specific coupon
+<br> `/coupons/:url` - Retrives a specific coupon
 
 ## Update single
 
-**`PATCH /coupons/:id?ionic=true`**
+**`PATCH /coupons/:id`**
 ```
 method: 'PATCH'
 {
-    url: 'https://{{your-builderly-domain}}/coupons/{{coupon._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/coupons/{{coupon._id}}',
     headers: {
         'Authorization': 'Bearer ' + token
     },
@@ -192,11 +192,11 @@ method: 'PATCH'
 ```
 
 ## Delete single
-**`DELETE /coupons/:id?ionic=true`**
+**`DELETE /coupons/:id`**
 ```
 method: 'DELETE'
 {
-    url: 'https://{{your-builderly-domain}}/coupons/{{coupon._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/coupons/{{coupon._id}}',
     headers: {
         'Authorization': 'Bearer ' + token
     },
