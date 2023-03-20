@@ -112,7 +112,7 @@ method: 'POST'
 **Responses**
 <br>`Success - status 201`
 ```
-{booking.id}
+    booking.id
 ```
 `Error - status 400`
 ```
@@ -170,7 +170,7 @@ method: 'GET'
 **Responses**
 <br>`Success - status 200`
 ```
-{Rendered HTML page}
+    Rendered HTML page
 ```
 `Error - status 500`
 ```
@@ -200,7 +200,7 @@ method: 'PATCH'
 **Responses**
 <br>`Success - status 200`
 ```
-{ booking }
+ booking 
 ```
 `Error - status 400`
 ```
@@ -230,7 +230,7 @@ method: 'DELETE'
 **Responses**
 <br>`Success - status 200`
 ```
-{ booking }
+  booking 
 ```
 `Not found - status 404`
 ```
