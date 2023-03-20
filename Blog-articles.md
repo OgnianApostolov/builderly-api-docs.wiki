@@ -89,7 +89,7 @@ method: 'POST'
         'Authorization': 'Bearer ' + token
     },
     json: true,
-    body: Model.body
+    body: blogpost
 }
 ```
 
@@ -156,13 +156,84 @@ Query parameters:
 
 <br>
 
-**`GET /blogposts/id - Retrieves a specific blogpost by ID`**
-**`Success - 200 `**
-**`Error - 404`**
 
-**`PATCH /blogposts/id - Updates a specific blogpost by ID`**
-**`Success - 200`**
-**`Error - 404`**
+## Retrieve a specific blogpost by URL
+
+**`GET /{{blogposts/blopost.url}}?ionic=true`**
+```
+method: 'GET'
+{
+    uri: 'https://{{your-builderly-domain}}/blogposts/{{blogpost.url}}?ionic=true',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+[{
+    id,
+    title,
+    collection,
+    url,
+    header,
+    description,
+    medias,
+    owner,
+    created,
+    custom_1,
+    custom_2,
+    custom_3,
+    comments,
+    suggestions,
+    locales,
+    containers
+}]
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/blogposts/{{blogpost.url}}?ionic=true` - Updates a specific blogpost
+
+<br>
+
+## Updates a specific blogpost by URL
+
+**`PATCH /blogposts/{{blogpost.id}}/ionic=true`**
+```
+method: 'PATCH'
+{
+    uri: 'https://{{your-builderly-domain}}/blogposts/{{blogpost.id}}?ionic=true',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{}
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/blogposts/{{blogpost.url}}?ionic=true` - Updates a specific blogpost
+
+<br>
+
 
 **`DELETE /blogposts/id - Deletes a specific blogpost by ID`**
 **`Success - 200`**
