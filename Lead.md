@@ -102,22 +102,157 @@
     }
 }
 ```
-**`GET /lead - Retrieves a list of leads`**
-**`Success - 200`**
-**`Error - 400`**
+# Methods
 
-**`POST /lead - Creates a new lead`**
-**`Success - 201`**
-**`Error - 400`**
 
-**`GET /lead/id - Retrieves a specific lead by ID`**
-**`Success - 200`**
-**`Error - 404`**
+## Create new
+<br>
 
-**`PATCH /lead/id - Updates a specific lead by ID`**
-**`Success - 200`**
-**`Error - 404`**
+**`POST /leads`** req.body required
+```
+method: 'POST'
+{
+    url: 'https://{{your-builderly-domain}}/leads',
+    headers,
+    json: true,
+    body: lead
+}
+```
 
-**`DELETE /lead/id - Deletes a specific lead by ID`**
-**`Success - 200`**
-**`Error - 404`**
+**Responses**
+<br>`Success - status 201`
+```
+{ order.id }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+
+## Retrieve multiple
+
+**`GET /leads?ionic=true`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/leads?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+[{ leads }]
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/leads?ionic=true` - Get all leads
+
+<br>
+
+
+## Retrieve single
+
+**`GET /leads/:id?ionic=true`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/leads/{{lead._id}}?ionic=true',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ lead }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/leads/:id?ionic=true` - Retrives a specific lead
+
+## Update single
+
+**`PATCH /leads/:id?ionic=true`**
+```
+method: 'PATCH'
+{
+    url: 'https://{{your-builderly-domain}}/leads/{{lead._id}}?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: blogpost
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ lead }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+`Not found - status 404`
+```
+{}
+```
+
+## Delete single
+**`DELETE /leads/:id?ionic=true`**
+```
+method: 'DELETE'
+{
+    url: 'https://{{your-builderly-domain}}/leads/{{lead._id}}?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ lead }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
