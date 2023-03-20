@@ -32,7 +32,7 @@
 ```
 method: 'POST'
 {
-    uri: 'https://{{your-builderly-domain}}/blogposts’,
+    uri: 'https://{{your-builderly-domain}}/collections',
     headers: {
         'Authorization': 'Bearer ' + token
     },
@@ -59,7 +59,7 @@ method: 'POST'
 ```
 method: 'GET'
 {
-    uri: 'https://{{your-builderly-domain}}/collections',
+    uri: 'https://{{your-builderly-domain}}/collections?ionic=true',
     headers: {},
     json: true,
     body: {}
@@ -88,7 +88,7 @@ method: 'GET'
 ```
 method: 'GET'
 {
-    uri: 'https://{{your-builderly-domain}}/collections/{{collecltion._id}}',
+    uri: 'https://{{your-builderly-domain}}/collections/{{collecltion._id}}?ionic=true',
     headers: {},
     json: true,
     body: {collection}
