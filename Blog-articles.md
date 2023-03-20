@@ -79,6 +79,15 @@ BlogPost blogpost = {
 ## Retrieve multiple
 
 **`GET /blogposts?ionic=true`**
+```
+method: 'GET'
+{
+    uri: 'https://{{your-builderly-domain}}/blogposts?ionic=true',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
 
 **Responses**
 <br>`Success - status 200`
@@ -121,21 +130,23 @@ Query parameters:
 ## Creates a new blogpost
 <br>
 
-**`POST /blogposts?ionic=true`**
+**`POST /blogposts`** req.body required
+```
+method: 'POST'
+{
+    uri: 'https://{{your-builderly-domain}}/blogposts',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: Model.body
+}
+```
 
 **Responses**
-<br>`Success - status 200`
+<br>`Success - status 201`
 ```
-[{
-    title,
-    url,
-    header,
-    description,
-    main_image,
-    other_images,
-    published,
-    author
-}]
+{}
 ```
 `Error - status 400`
 ```
