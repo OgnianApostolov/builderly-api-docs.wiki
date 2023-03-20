@@ -56,11 +56,11 @@ method: 'POST'
 
 ## Retrieve multiple
 
-**`GET /digital-content?ionic=true`**
+**`GET /digital-content`**
 ```
 method: 'GET'
 {
-    url: 'https://{{your-builderly-domain}}/digital-content?ionic=true',
+    url: 'https://{{your-builderly-domain}}/digital-content',
     headers: {},
     json: true,
     body: {}
@@ -70,7 +70,7 @@ method: 'GET'
 **Responses**
 <br>`Success - status 200`
 ```
-[{ digital-content }]
+[ digital-content ]
 ```
 `Error - status 500`
 ```
@@ -80,18 +80,18 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/digital-content?ionic=true` - Get all digital contents
+<br> `/digital-content` - Get all digital contents
 
 <br>
 
 
 ## Retrieve single
 
-**`GET /digital-content/:id?ionic=true`**
+**`GET /digital-content/:id`**
 ```
 method: 'GET'
 {
-    url: 'https://{{your-builderly-domain}}/digital-content/{{digital-content._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/digital-content/{{digital-content._id}}',
     headers: {},
     json: true,
     body: {}
@@ -111,15 +111,15 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/digital-content/:id?ionic=true` - Retrives a specific digital content
+<br> `/digital-content/:id` - Retrives a specific digital content
 
 ## Update single
 
-**`PATCH /digital-content/:id?ionic=true`**
+**`PATCH /digital-content/:id`**
 ```
 method: 'PATCH'
 {
-    url: 'https://{{your-builderly-domain}}/digital-content/{{digital-content._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/digital-content/{{digital-content._id}}',
     headers: {
         'Authorization': 'Bearer ' + token
     },
@@ -145,11 +145,11 @@ method: 'PATCH'
 ```
 
 ## Delete single
-**`DELETE /digital-content/:id?ionic=true`**
+**`DELETE /digital-content/:id`**
 ```
 method: 'DELETE'
 {
-    url: 'https://{{your-builderly-domain}}/digital-content/{{digital-content._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/digital-content/{{digital-content._id}}',
     headers: {
         'Authorization': 'Bearer ' + token
     },
