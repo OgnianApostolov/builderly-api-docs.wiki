@@ -137,6 +137,10 @@ method: 'GET'
     error_message
 }
 ```
+`Not found - status 404`
+```
+{}
+```
 
 Query parameters:
 * sortBy
@@ -192,6 +196,10 @@ method: 'GET'
     containers
 }
 ```
+`Not found - status 404`
+```
+{}
+```
 `Error - status 500`
 ```
 {
@@ -228,6 +236,10 @@ method: 'PATCH'
     error_message
 }
 ```
+`Not found - status 404`
+```
+{}
+```
 
 ## Delete single
 **`DELETE /blogposts/:id?ionic=true`**
@@ -247,6 +259,10 @@ method: 'DELETE'
 <br>`Success - status 200`
 ```
 { blogpost }
+```
+`Not found - status 404`
+```
+{}
 ```
 `Error - status 500`
 ```
