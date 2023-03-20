@@ -157,7 +157,7 @@ Query parameters:
 <br>
 
 
-## Retrieve a specific blogpost by URL
+## Retrieve single
 
 **`GET /{{blogposts/blopost.url}}?ionic=true`**
 ```
@@ -204,7 +204,7 @@ method: 'GET'
 
 <br>
 
-## Updates a specific blogpost by URL
+## Updates single
 
 **`PATCH /blogposts/{{blogpost.id}}/ionic=true`**
 ```
@@ -235,7 +235,7 @@ method: 'PATCH'
 <br>
 
 
-## Deletes a specific blogpost by URL
+## Delete single
 **`DELETE {{blogpost.url}}?ionic=true`**
 ```
 method: 'DELETE'
