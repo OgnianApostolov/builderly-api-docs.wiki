@@ -209,7 +209,9 @@ method: 'GET'
 method: 'PATCH'
 {
     uri: 'https://{{your-builderly-domain}}/blogposts/{{blogpost._id}}?ionic=true',
-    headers: {},
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
     json: true,
     body: blogpost
 }
@@ -233,7 +235,9 @@ method: 'PATCH'
 method: 'DELETE'
 {
     uri: 'https://{{your-builderly-domain}}/blogposts/{{blogpost._id}}?ionic=true',
-    headers: {},
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
     json: true,
     body: {}
 }
