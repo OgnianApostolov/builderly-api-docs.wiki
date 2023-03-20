@@ -89,7 +89,8 @@ BlogPost blogpost = {
     collection,
     additionalFieldsLocales,
     page_title,
-    filters
+    filters,
+    about_page
 }]
 ```
 `Error - status 400`
@@ -117,12 +118,31 @@ Query parameters:
 
 <br>
 
-## Create new
+## Creates a new blogpost
 <br>
 
-**`POST /blogposts - Creates a new blogpost`**
-**`Success - 201`**
-**`Error - 400`**
+**`POST /blogposts?ionic=true`**
+
+**Responses**
+<br>`Success - status 200`
+```
+[{
+    title,
+    url,
+    header,
+    description,
+    main_image,
+    other_images,
+    published,
+    author
+}]
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
 
 **`GET /blogposts/id - Retrieves a specific blogpost by ID`**
 **`Success - 200 `**
