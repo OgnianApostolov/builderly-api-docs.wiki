@@ -80,11 +80,11 @@ method: 'POST'
 
 ## Retrieve multiple
 
-**`GET /inventory?ionic=true`**
+**`GET /inventory`**
 ```
 method: 'GET'
 {
-    url: 'https://{{your-builderly-domain}}/inventory?ionic=true',
+    url: 'https://{{your-builderly-domain}}/inventory',
     headers: {
         'Authorization': 'Bearer ' + token
     },
@@ -96,7 +96,7 @@ method: 'GET'
 **Responses**
 <br>`Success - status 200`
 ```
-[{ inventory }]
+[inventory]
 ```
 `Error - status 500`
 ```
@@ -106,17 +106,17 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/inventory?ionic=true` - Get all records in inventory array
+<br> `/inventory` - Get all records in inventory array
 <br>
 
 
 ## Retrieve single
 
-**`GET /inventory/:id?ionic=true`**
+**`GET /inventory/:id`**
 ```
 method: 'GET'
 {
-    url: 'https://{{your-builderly-domain}}/inventory/{{inventory._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/inventory/{{inventory._id}}',
     headers: {},
     json: true,
     body: {}
@@ -140,15 +140,15 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/inventory/:id?ionic=true` - Retrives a specific inventory
+<br> `/inventory/:id` - Retrives a specific inventory
 
 ## Update single
 
-**`PATCH /inventory/:id?ionic=true`**
+**`PATCH /inventory/:id`**
 ```
 method: 'PATCH'
 {
-    url: 'https://{{your-builderly-domain}}/inventory/{{inventory._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/inventory/{{inventory._id}}',
     headers: {
         'Authorization': 'Bearer ' + token
     },
@@ -160,7 +160,7 @@ method: 'PATCH'
 **Responses**
 <br>`Success - status 200`
 ```
-{ blogpost }
+{ inventory }
 ```
 `Error - status 400`
 ```
@@ -174,11 +174,11 @@ method: 'PATCH'
 ```
 
 ## Delete single
-**`DELETE /inventory/:id?ionic=true`**
+**`DELETE /inventory/:id`**
 ```
 method: 'DELETE'
 {
-    url: 'https://{{your-builderly-domain}}/inventory/{{inventory._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/inventory/{{inventory._id}}',
     headers: {
         'Authorization': 'Bearer ' + token
     },
