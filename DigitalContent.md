@@ -23,22 +23,153 @@
     }
 }
 ```
-**`GET /digital_content - Retrieves a list of digital contents`**
-**`Success - 200`**
-**`Error - 400`**
+# Methods
 
-**`POST /digital_content - Creates a new digital content`**
-**`Success - 201`**
-**`Error - 400`**
 
-**`GET /digital_content/id - Retrieves a specific digital content by ID`**
-**`Success - 200 `**
-**`Error - 404`**
+## Create new
+<br>
 
-**`PATCH /digital_content/id - Updates a specific digital content by ID`**
-**`Success - 200 `**
-**`Error - 404`**
+**`POST /digital-content`** req.body required
+```
+method: 'POST'
+{
+    url: 'https://{{your-builderly-domain}}/digital-content’,
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: 
+}
+```
 
-**`DELETE /digital_content/id - Deletes a specific digital content by ID`**
-**`Success - 200 `**
-**`Error - 404`**
+**Responses**
+<br>`Success - status 201`
+```
+{}
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+
+## Retrieve multiple
+
+**`GET /digital-content?ionic=true`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/digital-content?ionic=true',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+[{ digital-content }]
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/digital-content?ionic=true` - Get all digital contents
+
+<br>
+
+
+## Retrieve single
+
+**`GET /digital-content/:id?ionic=true`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/digital-content/{{digital-content._id}}?ionic=true',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{
+    digital_content.file
+}
+```
+`Not found - status 404`
+```
+{}
+```
+
+* Example usages: 
+<br> `/digital-content/:id?ionic=true` - Retrives a specific blogpost
+
+## Update single
+
+**`PATCH /digital-content/:id?ionic=true`**
+```
+method: 'PATCH'
+{
+    url: 'https://{{your-builderly-domain}}/digital-content/{{digital-content._id}}?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: 
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ digital-content }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+`Not found - status 404`
+```
+{}
+```
+
+## Delete single
+**`DELETE /digital-content/:id?ionic=true`**
+```
+method: 'DELETE'
+{
+    url: 'https://{{your-builderly-domain}}/digital-content/{{digital-content._id}}?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ digital-content }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
