@@ -111,7 +111,7 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/digital-content/:id?ionic=true` - Retrives a specific blogpost
+<br> `/digital-content/:id?ionic=true` - Retrives a specific digital content
 
 ## Update single
 
