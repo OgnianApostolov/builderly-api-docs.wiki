@@ -40,11 +40,11 @@ Form form {
 ## Create new
 <br>
 
-**`POST /forms`** req.body required
+**`POST /forms?ionic=true`** req.body required
 ```
 method: 'POST'
 {
-    url: 'https://{{your-builderly-domain}}/forms,
+    url: 'https://{{your-builderly-domain}}/forms?ionic=true',
     headers,
     json: true,
     body: form
@@ -65,11 +65,11 @@ method: 'POST'
 
 ## Retrieve multiple
 
-**`GET /forms?ionic=true`**
+**`GET /forms?`**
 ```
 method: 'GET'
 {
-    url: 'https://{{your-builderly-domain}}/forms?ionic=true',
+    url: 'https://{{your-builderly-domain}}/forms',
     headers: {
         'Authorization': 'Bearer ' + token
     },
@@ -81,9 +81,7 @@ method: 'GET'
 **Responses**
 <br>`Success - status 200`
 ```
-[{
-    forms
-}]
+[forms]
 ```
 `Error - status 500`
 ```
@@ -93,18 +91,18 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/forms?ionic=true` - Get all forms
+<br> `/forms` - Get all forms
 
 <br>
 
 
 ## Retrieve single
 
-**`GET /forms/:id?ionic=true`**
+**`GET /forms/:id`**
 ```
 method: 'GET'
 {
-    url: 'https://{{your-builderly-domain}}/forms/{{forms._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/forms/{{forms._id}}',
     headers: {
         'Authorization': 'Bearer ' + token
     },
@@ -130,15 +128,15 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/forms/:id?ionic=true` - Retrives a specific form
+<br> `/forms/:id` - Retrives a specific form
 
 ## Update single
 
-**`PATCH /forms/:id?ionic=true`**
+**`PATCH /forms/:id`**
 ```
 method: 'PATCH'
 {
-    url: 'https://{{your-builderly-domain}}/forms/{{form._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/forms/{{form._id}}',
     headers: {
         'Authorization': 'Bearer ' + token
     },
@@ -164,11 +162,11 @@ method: 'PATCH'
 ```
 
 ## Delete single
-**`DELETE /forms/:id?ionic=true`**
+**`DELETE /forms/:id`**
 ```
 method: 'DELETE'
 {
-    url: 'https://{{your-builderly-domain}}/forms/{{form._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/forms/{{form._id}}',
     headers: {
         'Authorization': 'Bearer ' + token
     },
