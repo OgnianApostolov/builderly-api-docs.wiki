@@ -38,22 +38,162 @@
     }
 }
 ```
-**`GET /message - Retrieves a list of messages`**
-**`Success - 200`**
-**`Error - 400`**
+# Methods
 
-**`POST /message - Creates a new message`**
-**`Success - 201`**
-**`Error - 400`**
 
-**`GET /message/id - Retrieves a specific message by ID`**
-**`Success - 200`**
-**`Error - 404`**
+## Create new
+<br>
 
-**`PATCH /message/id - Updates a specific message by ID`**
-**`Success - 200`**
-**`Error - 404`**
+**`POST /messages`** req.body required
+```
+method: 'POST'
+{
+    url: 'https://{{your-builderly-domain}}/messages',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: message
+}
+```
 
-**`DELETE /message/id - Deletes a specific message by ID`**
-**`Success - 200`**
-**`Error - 404`**
+**Responses**
+<br>`Success - status 201`
+```
+{}
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+
+## Retrieve multiple
+
+**`GET /messages`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/messages',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+[ messages ]
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/messages` - Get all messages
+
+
+
+## Retrieve single
+
+**`GET /messages/:id`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/messages/{{message._id}}',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ 
+    message 
+}
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/messages/:id` - Retrives a specific message
+
+## Update single
+
+**`PATCH /messages/:id`**
+```
+method: 'PATCH'
+{
+    url: 'https://{{your-builderly-domain}}/messages/{{message._id}}',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: message
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ message }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+`Not found - status 404`
+```
+{}
+```
+
+## Delete single
+**`DELETE /messages/:id`**
+```
+method: 'DELETE'
+{
+    url: 'https://{{your-builderly-domain}}/messages/{{message._id}}',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ message }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
