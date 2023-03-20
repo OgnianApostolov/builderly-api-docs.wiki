@@ -66,23 +66,157 @@
     }
 }
 ```
-**`GET /coupon - Retrieves a list of coupons`**
-**`Success - 200`**
-**`Error - 400`**
+# Methods
 
-**`POST /coupon - Creates a new coupon`**
-**`Success - 201`**
-**`Error - 400`**
 
-**`GET /coupon/id - Retrieves a specific coupon by ID`**
-**`Success - 200 `**
-**`Error - 404`**
+## Create new
+<br>
 
-**`PATCH /coupon/id - Updates a specific coupon by ID`**
-**`Success - 200`**
-**`Error - 404`**
+**`POST /coupons`** req.body required
+```
+method: 'POST'
+{
+    url: 'https://{{your-builderly-domain}}/coupons,
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: coupon
+}
+```
 
-**`DELETE /coupon/id - Deletes a specific coupon by ID`**
-**`Success - 200`**
-**`Error - 404`**
+**Responses**
+<br>`Success - status 201`
+```
+{}
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
 
+## Retrieve multiple
+
+**`GET /coupons?ionic=true`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/coupons?ionic=true',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+[{ coupons }]
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/comments?ionic=true` - Get all comments
+
+<br>
+
+
+## Retrieve single
+
+**`GET /coupons/:url?ionic=true`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/coupons/{{coupons._id}}?ionic=true',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ coupon }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/coupons/:url?ionic=true` - Retrives a specific coupon
+
+## Update single
+
+**`PATCH /coupons/:id?ionic=true`**
+```
+method: 'PATCH'
+{
+    url: 'https://{{your-builderly-domain}}/coupons/{{coupon._id}}?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ coupon }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+`Not found - status 404`
+```
+{}
+```
+
+## Delete single
+**`DELETE /coupons/:id?ionic=true`**
+```
+method: 'DELETE'
+{
+    url: 'https://{{your-builderly-domain}}/coupons/{{coupon._id}}?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ coupon }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
