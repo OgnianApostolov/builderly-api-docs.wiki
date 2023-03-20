@@ -22,22 +22,160 @@
     }]
 }
 ```
-**`GET /collection - Retrieves a list of collections`**
-**`Success - 200`**
-**`Error - 400`**
+# Methods
 
-**`POST /collection - Creates a new collection`**
-**`Success - 201`**
-**`Error - 400`**
 
-**`GET /collection/id - Retrieves a specific collection by ID`**
-**`Success - 200 `**
-**`Error - 404`**
+## Create new
+<br>
 
-**`PATCH /collection/id - Updates a specific collection by ID`**
-**`Success - 200`**
-**`Error - 404`**
+**`POST /collections`** req.body required
+```
+method: 'POST'
+{
+    uri: 'https://{{your-builderly-domain}}/blogposts’,
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: collection
+}
+```
 
-**`DELETE /collection/id - Deletes a specific collection by ID`**
-**`Success - 200`**
-**`Error - 404`**
+**Responses**
+<br>`Success - status 201`
+```
+{}
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+
+## Retrieve multiple
+
+**`GET /collections?ionic=true`**
+```
+method: 'GET'
+{
+    uri: 'https://{{your-builderly-domain}}/collections',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+[{
+    {collections}
+}]
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+* Example usages: 
+<br> `/collections - Get all collection articles
+
+<br>
+
+
+## Retrieve single
+
+**`GET /collections/:id?ionic=true`**
+```
+method: 'GET'
+{
+    uri: 'https://{{your-builderly-domain}}/collections/{{collecltion._id}}',
+    headers: {},
+    json: true,
+    body: {collection}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{
+    {collection}
+}
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/blogposts/my-blog-article?ionic=true` - Retrives a specific blogpost
+
+## Update single
+
+**`PATCH /collections/:id?ionic=true`**
+```
+method: 'PATCH'
+{
+    uri: 'https://{{your-builderly-domain}}/blogposts/{{blogpost._id}}?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: collection
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+    { collection }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+`Not found - status 404`
+```
+{}
+```
+
+## Delete single
+**`DELETE /collections/:id?ionic=true`**
+```
+method: 'DELETE'
+{
+    uri: 'https://{{your-builderly-domain}}/collections/{{collection._id}}?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ collection }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
