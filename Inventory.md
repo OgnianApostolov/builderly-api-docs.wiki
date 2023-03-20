@@ -47,22 +47,158 @@
     }
 }
 ```
-**`GET /inventory - Retrieves a list of inventories`**
-**`Success - 200`**
-**`Error - 400`**
+# Methods
 
-**`POST /inventory - Creates a new inventory`**
-**`Success - 201`**
-**`Error - 400`**
 
-**`GET /inventory/id - Retrieves a specific inventory by ID`**
-**`Success - 200 `**
-**`Error - 404`**
+## Create new
+<br>
 
-**`PATCH /inventory/id - Updates a specific inventory by ID`**
-**`Success - 200 `**
-**`Error - 404`**
+**`POST /inventory`** req.body required
+```
+method: 'POST'
+{
+    url: 'https://{{your-builderly-domain}}/inventory',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
 
-**`DELETE /inventory/id - Deletes a specific inventory by ID`**
-**`Success - 200 `**
-**`Error - 404`**
+**Responses**
+<br>`Success - status 201`
+```
+{}
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+
+## Retrieve multiple
+
+**`GET /inventory?ionic=true`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/inventory?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+[{ inventory }]
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/inventory?ionic=true` - Get all records in inventory array
+<br>
+
+
+## Retrieve single
+
+**`GET /inventory/:id?ionic=true`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/inventory/{{inventory._id}}?ionic=true',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ inventory }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/inventory/:id?ionic=true` - Retrives a specific inventory
+
+## Update single
+
+**`PATCH /inventory/:id?ionic=true`**
+```
+method: 'PATCH'
+{
+    url: 'https://{{your-builderly-domain}}/inventory/{{inventory._id}}?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: blogpost
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ blogpost }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+`Not found - status 404`
+```
+{}
+```
+
+## Delete single
+**`DELETE /inventory/:id?ionic=true`**
+```
+method: 'DELETE'
+{
+    url: 'https://{{your-builderly-domain}}/inventory/{{inventory._id}}?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ inventory }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
