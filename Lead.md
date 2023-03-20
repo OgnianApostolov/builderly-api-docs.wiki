@@ -108,11 +108,11 @@ Lead lead {
 ## Create new
 <br>
 
-**`POST /leads`** req.body required
+**`POST /leads?ionic=true`** req.body required
 ```
 method: 'POST'
 {
-    url: 'https://{{your-builderly-domain}}/leads',
+    url: 'https://{{your-builderly-domain}}/leads?ionic=true',
     headers,
     json: true,
     body: lead
@@ -133,11 +133,11 @@ method: 'POST'
 
 ## Retrieve multiple
 
-**`GET /leads?ionic=true`**
+**`GET /leads`**
 ```
 method: 'GET'
 {
-    url: 'https://{{your-builderly-domain}}/leads?ionic=true',
+    url: 'https://{{your-builderly-domain}}/leads',
     headers: {
         'Authorization': 'Bearer ' + token
     },
@@ -149,7 +149,7 @@ method: 'GET'
 **Responses**
 <br>`Success - status 200`
 ```
-[{ leads }]
+[leads]
 ```
 `Error - status 500`
 ```
@@ -159,18 +159,18 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/leads?ionic=true` - Get all leads
+<br> `/leads` - Get all leads
 
 <br>
 
 
 ## Retrieve single
 
-**`GET /leads/:id?ionic=true`**
+**`GET /leads/:id`**
 ```
 method: 'GET'
 {
-    url: 'https://{{your-builderly-domain}}/leads/{{lead._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/leads/{{lead._id}}',
     headers: {},
     json: true,
     body: {}
@@ -194,20 +194,20 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/leads/:id?ionic=true` - Retrives a specific lead
+<br> `/leads/:id` - Retrives a specific lead
 
 ## Update single
 
-**`PATCH /leads/:id?ionic=true`**
+**`PATCH /leads/:id?`**
 ```
 method: 'PATCH'
 {
-    url: 'https://{{your-builderly-domain}}/leads/{{lead._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/leads/{{lead._id}}',
     headers: {
         'Authorization': 'Bearer ' + token
     },
     json: true,
-    body: blogpost
+    body: lead
 }
 ```
 
@@ -228,11 +228,11 @@ method: 'PATCH'
 ```
 
 ## Delete single
-**`DELETE /leads/:id?ionic=true`**
+**`DELETE /leads/:id`**
 ```
 method: 'DELETE'
 {
-    url: 'https://{{your-builderly-domain}}/leads/{{lead._id}}?ionic=true',
+    url: 'https://{{your-builderly-domain}}/leads/{{lead._id}}',
     headers: {
         'Authorization': 'Bearer ' + token
     },
