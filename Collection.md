@@ -80,10 +80,7 @@ method: 'GET'
 }
 ```
 * Example usages: 
-<br> `/collections - Get all collection articles
-
-<br>
-
+<br> `/collections` - Get all collection articles
 
 ## Retrieve single
 
