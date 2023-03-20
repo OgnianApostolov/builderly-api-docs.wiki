@@ -173,7 +173,7 @@ method: 'GET'
 **Responses**
 <br>`Success - status 200`
 ```
-[{
+{
     id,
     title,
     collection,
@@ -190,7 +190,7 @@ method: 'GET'
     suggestions,
     locales,
     containers
-}]
+}
 ```
 `Error - status 500`
 ```
@@ -211,14 +211,14 @@ method: 'PATCH'
     uri: 'https://{{your-builderly-domain}}/blogposts/{{blogpost._id}}?ionic=true',
     headers: {},
     json: true,
-    body: {}
+    body: blogpost
 }
 ```
 
 **Responses**
 <br>`Success - status 200`
 ```
-{}
+{ blogpost }
 ```
 `Error - status 400`
 ```
@@ -242,7 +242,7 @@ method: 'DELETE'
 **Responses**
 <br>`Success - status 200`
 ```
-{}
+{ blogpost }
 ```
 `Error - status 500`
 ```
