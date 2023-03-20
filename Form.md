@@ -34,22 +34,161 @@
     }
 }
 ```
-**`GET /form - Retrieves a list of forms`**
-**`Success - 200`**
-**`Error - 400`**
+# Methods
 
-**`POST /form - Creates a new form`**
-**`Success - 201`**
-**`Error - 400`**
 
-**`GET /form/id - Retrieves a specific form by ID`**
-**`Success - 200 `**
-**`Error - 404`**
+## Create new
+<br>
 
-**`PATCH /form/id - Updates a specific form by ID`**
-**`Success - 200 `**
-**`Error - 404`**
+**`POST /forms`** req.body required
+```
+method: 'POST'
+{
+    url: 'https://{{your-builderly-domain}}/forms,
+    headers,
+    json: true,
+    body: form
+}
+```
 
-**`DELETE /form/id - Deletes a specific form by ID`**
-**`Success - 200 `**
-**`Error - 404`**
+**Responses**
+<br>`Redirect - status 302`
+```
+{ currenturl }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+
+## Retrieve multiple
+
+**`GET /forms?ionic=true`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/forms?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+[{
+    forms
+}]
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/forms?ionic=true` - Get all forms
+
+<br>
+
+
+## Retrieve single
+
+**`GET /forms/:id?ionic=true`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/forms/{{forms._id}}?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ form }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/forms/:id?ionic=true` - Retrives a specific form
+
+## Update single
+
+**`PATCH /forms/:id?ionic=true`**
+```
+method: 'PATCH'
+{
+    url: 'https://{{your-builderly-domain}}/forms/{{form._id}}?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: form
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ form }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+`Not found - status 404`
+```
+{}
+```
+
+## Delete single
+**`DELETE /forms/:id?ionic=true`**
+```
+method: 'DELETE'
+{
+    url: 'https://{{your-builderly-domain}}/forms/{{form._id}}?ionic=true',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ form }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+`Not found - status 404`
+```
+{}
+```
