@@ -220,7 +220,7 @@ method: 'PATCH'
 ```
 
 ## Delete single
-**`DELETE /bookings/:id?ionic=true`**
+**`DELETE /bookings/:id**
 ```
 method: 'DELETE'
 {
