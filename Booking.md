@@ -186,7 +186,7 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/bookings/my_bookings/:id` - Retrives a specific booking
+<br> `/my_bookings/:id` - Retrives a specific booking
 
 ## Update single
 
