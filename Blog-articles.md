@@ -235,6 +235,30 @@ method: 'PATCH'
 <br>
 
 
-**`DELETE /blogposts/id - Deletes a specific blogpost by ID`**
-**`Success - 200`**
-**`Error - 404`**
+## Deletes a specific blogpost by URL
+**`DELETE {{blogpost.url}}?ionic=true`**
+```
+method: 'DELETE'
+{
+    uri: 'https://{{your-builderly-domain}}/blogposts?ionic=true',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+* Example usages: 
+<br> `/blogposts/{{blogpost.url}}?ionic=true?ionic=true` - Deletes a specific blogpost by URL
+
+<br>
