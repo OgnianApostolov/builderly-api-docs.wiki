@@ -28,22 +28,159 @@ NewsletterContact newsletterContact {
     }
 }
 ```
-**`GET /newsletter_contact - Retrieves a list of newsletters`**
-**`Success - 200`**
-**`Error - 400`**
+# Methods
 
-**`POST /newsletter_contact  - Creates a new newsletter`**
-**`Success - 200`**
-**`Error - 400`**
 
-**`GET /newsletter_contact/id - Retrieves a specific newsletter by ID`**
-**`Success - 200`**
-**`Error - 404`**
+## Create new
+<br>
 
-**`PATCH /newsletter_contact/id - Updates a specific newsletter by ID`**
-**`Success - 200`**
-**`Error - 404`**
+**`POST /newsletter_contacts`** req.body required
+```
+method: 'POST'
+{
+    url: 'https://{{your-builderly-domain}}/newsletter_contacts',
+    headers,
+    json: true,
+    body:
+}
+```
 
-**`DELETE /newsletter_contact/id - Deletes a specific newsletter by ID`**
-**`Success - 200`**
-**`Error - 404`**
+**Responses**
+<br>`Success - status 200`
+```
+{}
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+
+## Retrieve multiple
+
+**`GET /newsletter_contacts`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/newsletter_contacts',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+[newsletter_contacts]
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/newsletter_contacts` - Get all blog articles
+
+<br>
+
+
+## Retrieve single
+
+**`GET /newsletter_contacts/:id`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/newsletter_contacts/{{newsletter_contact._id}}',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ newsletter_contact }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/newsletter_contacts/:id` - Retrives a specific newsletter contact
+
+## Update single
+
+**`PATCH /newsletter_contacts/:id`**
+```
+method: 'PATCH'
+{
+    url: 'https://{{your-builderly-domain}}/newsletter_contacts/{{newsletter_contact._id}}',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ newsletter_contact }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+`Not found - status 404`
+```
+{}
+```
+
+## Delete single
+**`DELETE /newsletter_contacts/:id`**
+```
+method: 'DELETE'
+{
+    url: 'https://{{your-builderly-domain}}/newsletter_contacts/{{newsletter_contact._id}}',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ blogpost }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
