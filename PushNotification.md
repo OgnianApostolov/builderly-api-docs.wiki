@@ -62,7 +62,9 @@ method: 'POST'
 method: 'GET'
 {
     url: 'https://{{your-builderly-domain}}/push-notification-info',
-    headers: {},
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
     json: true,
     body: {}
 }
@@ -93,9 +95,7 @@ method: 'GET'
 method: 'DELETE'
 {
     url: 'https://{{your-builderly-domain}}/push-notification/{{notification._id}}',
-    headers: {
-        'Authorization': 'Bearer ' + token
-    },
+    headers: {},
     json: true,
     body: {}
 }
