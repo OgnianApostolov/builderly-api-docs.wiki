@@ -87,7 +87,7 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/push-notification-info?ionic=true` - Get all notifications
+<br> `/push-notification-info` - Get all notifications
 
 ## Delete single
 **`DELETE /push-notification/:id?`**
