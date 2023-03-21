@@ -115,22 +115,154 @@ Order order {
     }
 }
 ```
-**`GET /order - Retrieves a list of orders`**
-**`Success - 200`**
-**`Error - 400`**
+# Methods
 
-**`POST /order  - Creates a new order`**
-**`Success - 201`**
-**`Error - 400`**
 
-**`GET /order/id - Retrieves a specific order by ID`**
-**`Success - 200`**
-**`Error - 404`**
+## Create new
+<br>
 
-**`PATCH /order/id - Updates a specific order by ID`**
-**`Success - 200`**
-**`Error - 404`**
+**`POST /orders`** req.body required
+```
+method: 'POST'
+{
+    url: 'https://{{your-builderly-domain}}/orders',
+    headers: {},
+    json: true,
+    body: order
+}
+```
 
-**`DELETE /order/id - Deletes a specific order by ID`**
-**`Success - 200`**
-**`Error - 404`**
+**Responses**
+<br>`Success - status 200`
+```
+{}
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+
+## Retrieve multiple
+
+**`GET /orders`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/orders',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+[orders]
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+
+* Example usages: 
+<br> `/orders` - Get all orders
+
+<br>
+
+
+## Retrieve single
+
+**`GET /orders/:id`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/orders/{{order._id}}',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ order }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
+
+* Example usages: 
+<br> `/orders/:id` - Retrives a specific order
+
+## Update single
+
+**`PATCH /orders/:id`**
+```
+method: 'PATCH'
+{
+    url: 'https://{{your-builderly-domain}}/orders/{{order._id}}',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ order }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+`Not found - status 404`
+```
+{}
+```
+
+## Delete single
+**`DELETE /orders/:id`**
+```
+method: 'DELETE'
+{
+    url: 'https://{{your-builderly-domain}}/orders/{{order._id}}',
+    headers: {},
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ order }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
