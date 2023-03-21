@@ -79,7 +79,7 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/vouchers?ionic=true` - Get all vouchers
+<br> `/vouchers` - Get all vouchers
 
 <br>
 
