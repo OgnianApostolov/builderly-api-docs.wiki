@@ -35,7 +35,7 @@ method: 'POST'
         'Authorization': 'Bearer ' + token
     },
     json: true,
-    body: blogpost
+    body: {}
 }
 ```
 
