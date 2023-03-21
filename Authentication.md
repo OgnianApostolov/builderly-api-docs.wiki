@@ -1,4 +1,4 @@
-# Authentication 
+# Intro 
 Basic Authentication is required for most REST API calls.
 
 Create post request to users/login to generate an access token.
