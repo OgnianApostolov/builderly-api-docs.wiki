@@ -1,10 +1,10 @@
 # Webhook authentication 
 Basic Authentication is required for most REST API calls.
 
-Create post request to users/login to generate an access token.
+Create post request to users/login to generate an access key.
 
 ```
-POST /users/login returns { user, token }
+POST /users/login returns { user, key }
 success - 201
 error - 400
 {
@@ -14,7 +14,7 @@ error - 400
 ```
 ## Set the auth header in your request
 
-Then include the access token in your header.
+Then include the access key in your header.
 ```
 method: 'POST'
 {
@@ -37,7 +37,7 @@ method: 'POST'
 { error_message }
 ```
 
-## Set the X-API-TOKEN header in your requests
+## Set the X-API-KEY header in your requests
 
 Then include the api token in your header.
 ```
@@ -45,7 +45,7 @@ method: 'ANY'
 {
     uri: 'https://{{your-builderly-domain}}/webhook/{{action}}',
     headers: {
-        'X-API-TOKEN': api_token
+        'X-API-KEY': api_token
     },
     json: true,
     body: {}
