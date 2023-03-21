@@ -85,7 +85,7 @@ method: 'GET'
 ```
 
 * Example usages: 
-<br> `/newsletter_contacts` - Get all blog articles
+<br> `/newsletter_contacts` - Get all newsletter contacts
 
 <br>
 
@@ -172,7 +172,7 @@ method: 'DELETE'
 **Responses**
 <br>`Success - status 200`
 ```
-{ blogpost }
+{ newsletter_contact }
 ```
 `Not found - status 404`
 ```
