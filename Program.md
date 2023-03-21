@@ -182,7 +182,7 @@ method: 'GET'
         showSortByPrice,
         about_page,
         site_name
-        }
+    }
 ]
 ```
 `Error - status 500`
