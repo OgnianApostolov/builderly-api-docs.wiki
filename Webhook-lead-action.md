@@ -1,6 +1,6 @@
 # Model
 ```
-"Lead": {
+LeadWebhook lead_webhook: {
     "firstname": {
         "type": "string",
         "required": "true"
@@ -21,10 +21,6 @@
         "type": "string",
         "required": "true"
     },
-    "address": {
-        "type": "string",
-        "required": "true"
-    },
     "city": {
         "type": "string",
         "required": "true"
@@ -38,6 +34,18 @@
         "required": "true"
     },
     "zip_code": {
+        "type": "string",
+        "required": "true"
+    },
+    "notes": {
+        "type": "string",
+        "required": "true"
+    },
+    "company_name": {
+        "type": "string",
+        "required": "true"
+    },
+    "tax_identification_number": {
         "type": "string",
         "required": "true"
     },
@@ -66,14 +74,14 @@ method: 'POST'
         'Authorization': 'Bearer ' + token
     },
     json: true,
-    body: blogpost
+    body: webhook_lead
 }
 ```
 
 **Responses**
 <br>`Success - status 201`
 ```
-{ req.body }
+{ webhook_lead}
 ```
 `Error - status 400`
 ```
