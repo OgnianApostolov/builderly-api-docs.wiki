@@ -40,7 +40,7 @@
 ```
 method: 'GET'
 {
-    url: 'https://{{your-builderly-domain}}/blogposts?ionic=true',
+    url: 'https://{{your-builderly-domain}}/webhook/blogposts',
     headers: {},
     json: true,
     body: {}
