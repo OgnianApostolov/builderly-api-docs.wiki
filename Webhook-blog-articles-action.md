@@ -100,6 +100,7 @@ method: 'PATCH'
 {}
 ```
 
+# Model - Delete
 ## Delete single
 **`DELETE /webhook/blogpost/:id`**
 ```
