@@ -1,3 +1,4 @@
+# Model
 ```
 Collection collection {
     "_id": {
