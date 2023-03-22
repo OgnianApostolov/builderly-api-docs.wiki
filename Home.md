@@ -17,6 +17,6 @@ The structure of each article is as follows:
 
 The webhook actions may be of particular interest in most cases. However, the webhooks require an API key, which could be sourced via the API or straight from the [Builderly](https://admin.max-media.io) admin dashboard.
 
-We wish you happy coding.
+We wish you happy coding :)
 
 Kind regards,<br>The Builderly Team
