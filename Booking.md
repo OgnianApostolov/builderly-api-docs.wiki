@@ -1,3 +1,4 @@
+# Model
 ```
 Booking booking = {
     "_id": {
