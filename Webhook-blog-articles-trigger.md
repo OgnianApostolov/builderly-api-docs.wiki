@@ -36,7 +36,7 @@
 
 ## Retrieve multiple
 
-**`GET /blogposts?ionic=true`**
+**`GET /webhook/blogposts`**
 ```
 method: 'GET'
 {
