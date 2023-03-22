@@ -115,9 +115,7 @@ method: 'DELETE'
 **Responses**
 <br>`Success - status 200`
 ```
-{ 
-    webhook_blogpost 
-}
+{}
 ```
 `Not found - status 404`
 ```
