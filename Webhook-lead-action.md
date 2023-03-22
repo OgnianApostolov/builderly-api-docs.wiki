@@ -65,7 +65,7 @@ LeadWebhook lead_webhook: {
 ## Create new
 <br>
 
-**`POST /webhook/lead`** req.body required
+**`POST 'https://{{your-builderly-domain}}/webhook/lead'`** req.body required
 ```
 method: 'POST'
 {
