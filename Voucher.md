@@ -1,3 +1,4 @@
+# Model
 ```
 Voucher voucher {
     "_id": {
