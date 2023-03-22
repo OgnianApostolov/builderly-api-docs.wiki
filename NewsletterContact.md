@@ -1,3 +1,4 @@
+# Model
 ```
 NewsletterContact newsletterContact {
     "_id": {
