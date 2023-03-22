@@ -1,3 +1,4 @@
+# Model
 ```
 Coupon coupon {
     "_id": {
