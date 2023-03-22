@@ -51,15 +51,13 @@ method: 'GET'
 <br>`Success - status 200`
 ```
 [{
-    id: blogpost._id,
-    title: blogpost.title,
-    url: blogpost.url,
-    header: blogpost.header,
-    description: blogpost.description,
-    main_image: blogpost.medias[0],
-    other_images: blogpost.medias.splice(1),
-    published: blogpost.published,
-    author: user.name      
+    id,
+    title,
+    url,
+    header,
+    description,
+    published,
+    author      
 }]
 ```
 `Error - status 500`
