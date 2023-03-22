@@ -113,7 +113,7 @@ method: 'PATCH'
 ```
 method: 'DELETE'
 {
-    url: 'https://{{your-builderly-domain}}/webhook/blogpost/reference_id'',
+    url: 'https://{{your-builderly-domain}}/webhook/blogpost/reference_id',
     headers: {
         'Authorization': 'Bearer ' + token
     },
