@@ -36,14 +36,24 @@
 
 ## Retrieve multiple
 
-**`GET /webhook/blogposts`**
+**`GET 'https://{{your-builderly-domain}}/webhook/blogposts'`**
 ```
 method: 'GET'
 {
     url: 'https://{{your-builderly-domain}}/webhook/blogposts',
     headers: {},
     json: true,
-    body: {}
+    body: {
+            id: blogpost._id,
+            title: blogpost.title,
+            url: blogpost.url,
+            header: blogpost.header,
+            description: blogpost.description,
+            main_image: blogpost.medias[0],
+            other_images: blogpost.medias.splice(1),
+            published: blogpost.published,
+            author: user.name
+          }
 }
 ```
 
@@ -66,5 +76,3 @@ method: 'GET'
     error_message
 }
 ```
-
-<br> `/webhook/blogposts` - Get all blog articles
