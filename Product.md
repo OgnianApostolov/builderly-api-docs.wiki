@@ -1,3 +1,4 @@
+# Model
 ```
 Products product {
     "_id": {
