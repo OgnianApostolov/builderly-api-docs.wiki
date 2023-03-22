@@ -1,3 +1,4 @@
+# Model
 ```
 Inventory inventory {
     "_id": {
