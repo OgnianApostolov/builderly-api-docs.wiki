@@ -44,16 +44,24 @@
 ## Create new
 <br>
 
-**`POST /webhook/blogpost`** req.body required
+**`POST 'https://{{your-builderly-domain}}/webhook/blogpost'`** req.body required
 ```
 method: 'POST'
 {
-    url: 'https://{{your-builderly-domain}}/webhook/blogpost',
+    url: 'https://{{your-builderly-domain}}/webhook/blogpost/reference_id',
     headers: {
         'Authorization': 'Bearer ' + token
     },
     json: true,
-    body: blogpost
+    body: { 
+        title: req.body.title,
+        header: req.body.header,
+        description: req.body.description,
+        published: req.body.publishedAt ? true : false,
+        reference_id: req.body.reference_id,
+        url,
+        owner_id: user._id
+    }
 }
 ```
 
@@ -71,11 +79,11 @@ method: 'POST'
 
 ## Update single
 
-**`PATCH /webhook/blogpost`**
+**`PATCH 'https://{{your-builderly-domain}}/webhook/blogpost/reference_id'`**
 ```
 method: 'PATCH'
 {
-    url: 'https://{{your-builderly-domain}}/webhook/blogpost',
+    url: 'https://{{your-builderly-domain}}/webhook/blogpost/reference_id',
     headers: {
         'Authorization': 'Bearer ' + token
     },
@@ -101,11 +109,11 @@ method: 'PATCH'
 ```
 
 ## Delete single
-**`DELETE /webhook/blogpost`**
+**`DELETE 'https://{{your-builderly-domain}}/webhook/blogpost/reference_id'`**
 ```
 method: 'DELETE'
 {
-    url: 'https://{{your-builderly-domain}}//webhook/blogpost/{{blogpost._id}}',
+    url: 'https://{{your-builderly-domain}}/webhook/blogpost/reference_id'',
     headers: {
         'Authorization': 'Bearer ' + token
     },
