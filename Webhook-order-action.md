@@ -1,9 +1,5 @@
 ```
-POST /webhook/order
-Success - 201 - Order was successfully created
-Error - 400 - Bad request
-
-{
+OrderWebhook order_webook: {
     "firstname": {
         "type": "string",
         "required": "true"
@@ -100,20 +96,3 @@ Error - 400 - Bad request
     }
 }
 
-
-
-PATCH /webhook/fulfill-order
-Success - 200 - Order was successfully updated
-Error - 400 - Bad request
-
-{
-    "fulfilled": {
-        "type": "boolean",
-        "required": "true"
-    },
-    "reference_id": {
-        "type": "string",
-        "required": "true"
-    }
-}
-```
