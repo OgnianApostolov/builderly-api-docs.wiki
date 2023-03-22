@@ -1,12 +1,5 @@
+# Model
 ```
-POST /webhook/lead
-Success - 201 - Lead was successfully created
-Error - 400 - Bad request
-
-PATCH /webook/lead
-Success - 200 - Lead was successfully updated
-Error - 400 - Bad request
-
 "Lead": {
     "firstname": {
         "type": "string",
