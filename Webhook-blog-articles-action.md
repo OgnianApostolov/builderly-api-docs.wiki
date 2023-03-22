@@ -44,7 +44,7 @@
 ## Create new
 <br>
 
-**`POST /blogposts`** req.body required
+**`POST /webhook/blogpost`** req.body required
 ```
 method: 'POST'
 {
@@ -101,7 +101,7 @@ method: 'PATCH'
 ```
 
 ## Delete single
-**`DELETE /webhook/blogpost/:id`**
+**`DELETE /webhook/blogpost`**
 ```
 method: 'DELETE'
 {
