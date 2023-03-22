@@ -1,12 +1,6 @@
+# Model
+
 ```
-POST /webhook/blogpost
-Success - 201 Blogpost was successfully created
-Error - 400 Bad request
-
-PATCH /webhook/blogpost
-Success - 200 Blogpost was successfully updated
-Error - 400 Bad request
-
 {
     "title": {
         "type": "string",
@@ -20,10 +14,10 @@ Error - 400 Bad request
         "type": "string",
         "required": "true"
     },
-    "medias": {
+    "medias": [{
         "type": "string",
         "required": "true"
-    },
+    }],
     "collection": {
         "type": "string",
         "required": "true"
@@ -35,18 +29,103 @@ Error - 400 Bad request
     "reference_id": {
         "type": "string",
         "required": "true"
+    },
+    "url": {
+        "type": "string"
+    },
+    "owner_id" : {
+        "type": "string"
     }
 }
+```
+# Methods
 
-DELETE /webhook/blogpost
-Success - 200 - Product was successfully removed
-Error - 500 - Error
 
-Either Blogpost.id or issuing system Blogpost.id
+## Create new
+<br>
+
+**`POST /blogposts`** req.body required
+```
+method: 'POST'
 {
-     "reference_id": {
-        "type": "string",
-        "required": "true"
-    }
+    url: 'https://{{your-builderly-domain}}/webhook/blogpost',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: blogpost
+}
+```
+
+**Responses**
+<br>`Success - status 201`
+```
+{}
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+
+## Update single
+
+**`PATCH /webhook/blogpost`**
+```
+method: 'PATCH'
+{
+    url: 'https://{{your-builderly-domain}}/webhook/blogpost',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: blogpost
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ blogpost }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+`Not found - status 404`
+```
+{}
+```
+
+## Delete single
+**`DELETE /webhook/blogpost/:id`**
+```
+method: 'DELETE'
+{
+    url: 'https://{{your-builderly-domain}}//webhook/blogpost/{{blogpost._id}}',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ blogpost }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
 }
 ```
