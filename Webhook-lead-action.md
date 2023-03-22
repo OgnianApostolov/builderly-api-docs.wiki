@@ -51,3 +51,33 @@
     }
 }
 ```
+
+# Method
+
+## Create new
+<br>
+
+**`POST /webhook/lead`** req.body required
+```
+method: 'POST'
+{
+    url: 'https://{{your-builderly-domain}}/webhook/lead',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: blogpost
+}
+```
+
+**Responses**
+<br>`Success - status 201`
+```
+{ req.body }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
