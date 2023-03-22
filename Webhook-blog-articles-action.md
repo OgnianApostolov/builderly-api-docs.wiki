@@ -1,7 +1,7 @@
 # Model
 
 ```
-{
+BlogpostWebhook blogpost_webhook = {
     "title": {
         "type": "string",
         "required": "true"
@@ -22,19 +22,13 @@
         "type": "string",
         "required": "true"
     },
-    "published": {
+    "publishedAt": {
         "type": "string",
         "required": "true"
     },
     "reference_id": {
         "type": "string",
         "required": "true"
-    },
-    "url": {
-        "type": "string"
-    },
-    "owner_id" : {
-        "type": "string"
     }
 }
 ```
@@ -53,22 +47,16 @@ method: 'POST'
         'Authorization': 'Bearer ' + token
     },
     json: true,
-    body: { 
-        title: req.body.title,
-        header: req.body.header,
-        description: req.body.description,
-        published: req.body.publishedAt ? true : false,
-        reference_id: req.body.reference_id,
-        url,
-        owner_id: user._id
-    }
+    body: blogpost_webhook;
 }
 ```
 
 **Responses**
 <br>`Success - status 201`
 ```
-{}
+{ 
+    blogpost_webhook 
+}
 ```
 `Error - status 400`
 ```
@@ -88,14 +76,16 @@ method: 'PATCH'
         'Authorization': 'Bearer ' + token
     },
     json: true,
-    body: blogpost
+    body: webhook_blogpost
 }
 ```
 
 **Responses**
 <br>`Success - status 200`
 ```
-{ blogpost }
+{ 
+    webhook_blogpost
+}
 ```
 `Error - status 400`
 ```
@@ -125,7 +115,9 @@ method: 'DELETE'
 **Responses**
 <br>`Success - status 200`
 ```
-{ blogpost }
+{ 
+    webhook_blogpost 
+}
 ```
 `Not found - status 404`
 ```
