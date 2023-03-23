@@ -67,3 +67,32 @@
     }
 }
 ```
+
+# Method
+
+## Retrieve multiple
+
+**`GET /webhook/leads`**
+```
+method: 'GET'
+{
+    url: 'https://{{your-builderly-domain}}/webhook/leads',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: lead
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+[ lead ]
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
