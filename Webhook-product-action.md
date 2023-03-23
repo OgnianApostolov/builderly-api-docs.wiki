@@ -1,7 +1,7 @@
 # Model
 
 ```
-product": {
+"ProductWebhook product_webhook": {
     "name": {
         "type": "string",
         "required": "true"
@@ -52,3 +52,95 @@ product": {
 ```
 
 #Methods
+
+# Methods
+
+
+## Creates new webhook product
+<br>
+
+**`POST 'https://{{your-builderly-domain}}/webhook/product'`** req.body required
+```
+method: 'POST'
+{
+    url: 'https://{{your-builderly-domain}}/webhook/product',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: product_webhook
+}
+```
+
+**Responses**
+<br>`Success - status 201`
+```
+{ product_webhook }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+
+## Updates product webhook by ID
+
+**`PATCH 'https://{{your-builderly-domain}}/webhook/product'`**
+```
+method: 'PATCH'
+{
+    url: 'https://{{your-builderly-domain}}/webhook/product',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: 
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ product_webhook }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
+`Not found - status 404`
+```
+{}
+```
+
+## Deletes a product webhook by ID
+**`DELETE 'https://{{your-builderly-domain}}/webhook/product'`**
+```
+method: 'DELETE'
+{
+    url: 'https://{{your-builderly-domain}}/webhook/product',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: {}
+}
+```
+
+**Responses**
+<br>`Success - status 200`
+```
+{ product_webhook }
+```
+`Not found - status 404`
+```
+{}
+```
+`Error - status 500`
+```
+{
+    error_message
+}
+```
