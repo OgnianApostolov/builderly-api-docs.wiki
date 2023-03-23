@@ -81,14 +81,14 @@ method: 'GET'
         'Authorization': 'Bearer ' + token
     },
     json: true,
-    body: lead
+    body: lead_webhook
 }
 ```
 
 **Responses**
 <br>`Success - status 200`
 ```
-[ lead ]
+[ lead_webhook ]
 ```
 `Error - status 500`
 ```
