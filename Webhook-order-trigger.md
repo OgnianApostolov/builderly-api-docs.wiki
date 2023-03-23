@@ -1,6 +1,6 @@
 # Model
 ```
-{
+"OrderWebhook order_webhook": {
   "finalized": {
     "type": "boolean",
     "required": "true"
