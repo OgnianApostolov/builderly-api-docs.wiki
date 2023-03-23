@@ -56,7 +56,7 @@
 # Methods
 
 
-## Creates a new webhook product
+## Create new webhook product
 <br>
 
 **`POST 'https://{{your-builderly-domain}}/webhook/product'`** req.body required
@@ -84,7 +84,7 @@ method: 'POST'
 }
 ```
 
-## Updates a product webhook by ID
+## Update product webhook by ID
 
 **`PATCH 'https://{{your-builderly-domain}}/webhook/product'`**
 ```
@@ -115,7 +115,7 @@ method: 'PATCH'
 {}
 ```
 
-## Deletes a product webhook by ID
+## Delete webhook by ID
 **`DELETE 'https://{{your-builderly-domain}}/webhook/product'`**
 ```
 method: 'DELETE'
