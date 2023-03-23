@@ -99,7 +99,7 @@ OrderWebhook order_webook: {
 }
 ```
 
-# Methods
+# Method
 
 
 ## Create new
