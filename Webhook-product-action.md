@@ -56,7 +56,7 @@
 # Methods
 
 
-## Creates new webhook product
+## Creates a new webhook product
 <br>
 
 **`POST 'https://{{your-builderly-domain}}/webhook/product'`** req.body required
@@ -84,7 +84,7 @@ method: 'POST'
 }
 ```
 
-## Updates product webhook by ID
+## Updates a product webhook by ID
 
 **`PATCH 'https://{{your-builderly-domain}}/webhook/product'`**
 ```
