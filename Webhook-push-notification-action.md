@@ -20,7 +20,7 @@
 # Methods
 
 
-## Creates new webhook product
+## Create new
 <br>
 
 **`POST 'https://{{your-builderly-domain}}/webhook/send-push-notification'`**
