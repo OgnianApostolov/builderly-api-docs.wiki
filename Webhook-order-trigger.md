@@ -95,6 +95,8 @@
   }
 }
 ```
+# Method
+
 ## Retrieve multiple
 
 **`GET /webhook/orders`**
