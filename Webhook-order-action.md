@@ -95,4 +95,35 @@ OrderWebhook order_webook: {
         "required": "true"
     }
 }
+```
 
+# Methods
+
+
+## Create new
+<br>
+
+**`POST 'https://{{your-builderly-domain}}/webhook/order'`** req.body required
+```
+method: 'POST'
+{
+    url: 'https://{{your-builderly-domain}}/webhook/order',
+    headers: {
+        'Authorization': 'Bearer ' + token
+    },
+    json: true,
+    body: webhook_order
+}
+```
+
+**Responses**
+<br>`Success - status 201`
+```
+{ }
+```
+`Error - status 400`
+```
+{
+    error_message
+}
+```
