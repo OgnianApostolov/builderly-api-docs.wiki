@@ -15,7 +15,7 @@ Products product {
         "required": "true"
     },
     "static_url": {
-        "type": "string",
+        "type": "string"
     },
     "ribbon": {
         "type": "string"
@@ -66,7 +66,7 @@ Products product {
         }
     }],
     "collection_id": {
-        "ref": "Collection._ObjectId,"
+        "ref": "Collection._ObjectId"
     },
     "grouping": [{
         "collection_id": {
@@ -98,7 +98,7 @@ Products product {
         "type": "string"
     },
     "about_page": {
-        "ref": "AboutPage_.ObjectId",
+        "ref": "AboutPage_.ObjectId"
     },
     "is_digital": {
         "type": "boolean",
@@ -106,14 +106,14 @@ Products product {
     },
     "digital_contents": [{
         "content": {
-            "ref": "DigitalContent._ObjectId",
+            "ref": "DigitalContent._ObjectId"
         },
-        "option:" {
+        "option": {
             "type": "string"
         }
     }],
     "suitability_price_plans": [{
-        "type": "PricePlan._ObjectId",
+        "type": "PricePlan._ObjectId"
     }],
     "isSuitable": {
         "type": "boolean"
