@@ -105,7 +105,7 @@ method: 'GET'
 {
     url: 'https://{{your-builderly-domain}}/webhook/orders',
     headers: {
-        'Authorization': 'Bearer ' + token
+        'X-API-KEY': api_key
     },
     json: true,
     body: order_webhook
