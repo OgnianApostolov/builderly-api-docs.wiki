@@ -65,7 +65,7 @@ method: 'POST'
 {
     url: 'https://{{your-builderly-domain}}/webhook/product',
     headers: {
-        'Authorization': 'Bearer ' + token
+        'X-API-KEY': api_key
     },
     json: true,
     body: product_webhook
@@ -92,7 +92,7 @@ method: 'PATCH'
 {
     url: 'https://{{your-builderly-domain}}/webhook/product',
     headers: {
-        'Authorization': 'Bearer ' + token
+        'X-API-KEY': api_key
     },
     json: true,
     body: 
