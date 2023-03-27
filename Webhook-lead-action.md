@@ -71,7 +71,7 @@ method: 'POST'
 {
     url: 'https://{{your-builderly-domain}}/webhook/lead',
     headers: {
-        'Authorization': 'Bearer ' + token
+        'X-API-KEY': api_key
     },
     json: true,
     body: webhook_lead
