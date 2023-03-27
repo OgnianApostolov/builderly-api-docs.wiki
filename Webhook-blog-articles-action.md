@@ -42,9 +42,9 @@ BlogpostWebhook blogpost_webhook = {
 ```
 method: 'POST'
 {
-    url: 'https://{{your-builderly-domain}}/webhook/blogpost/reference_id',
+    url: 'https://{{your-builderly-domain}}/webhook/blogpost',
     headers: {
-        'Authorization': 'Bearer ' + token
+        'X-API-KEY': api_key
     },
     json: true,
     body: blogpost_webhook;
@@ -67,13 +67,13 @@ method: 'POST'
 
 ## Update single
 
-**`PATCH 'https://{{your-builderly-domain}}/webhook/blogpost/reference_id'`**
+**`PATCH 'https://{{your-builderly-domain}}/webhook/blogpost'`**
 ```
 method: 'PATCH'
 {
-    url: 'https://{{your-builderly-domain}}/webhook/blogpost/reference_id',
+    url: 'https://{{your-builderly-domain}}/webhook/blogpost',
     headers: {
-        'Authorization': 'Bearer ' + token
+        'X-API-KEY': api_key
     },
     json: true,
     body: webhook_blogpost
@@ -99,13 +99,13 @@ method: 'PATCH'
 ```
 
 ## Delete single
-**`DELETE 'https://{{your-builderly-domain}}/webhook/blogpost/reference_id'`**
+**`DELETE 'https://{{your-builderly-domain}}/webhook/blogpost'`**
 ```
 method: 'DELETE'
 {
-    url: 'https://{{your-builderly-domain}}/webhook/blogpost/reference_id',
+    url: 'https://{{your-builderly-domain}}/webhook/blogpost',
     headers: {
-        'Authorization': 'Bearer ' + token
+        'X-API-KEY': api_key
     },
     json: true,
     body: {}
