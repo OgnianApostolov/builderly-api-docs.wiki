@@ -29,7 +29,7 @@ method: 'POST'
 {
     url: 'https://{{your-builderly-domain}}/webhook/send-push-notification',
     headers: {
-        'Authorization': 'Bearer ' + token
+        'X-API-KEY': api_key
     },
     json: true,
     body: {}
