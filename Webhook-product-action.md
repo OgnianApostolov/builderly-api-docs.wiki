@@ -122,7 +122,7 @@ method: 'DELETE'
 {
     url: 'https://{{your-builderly-domain}}/webhook/product',
     headers: {
-        'Authorization': 'Bearer ' + token
+        'X-API-KEY': api_key
     },
     json: true,
     body: {}
