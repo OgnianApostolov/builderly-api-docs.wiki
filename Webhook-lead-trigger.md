@@ -78,7 +78,7 @@ method: 'GET'
 {
     url: 'https://{{your-builderly-domain}}/webhook/leads',
     headers: {
-        'Authorization': 'Bearer ' + token
+        'X-API-KEY': api_key
     },
     json: true,
     body: lead_webhook
