@@ -111,7 +111,7 @@ method: 'POST'
 {
     url: 'https://{{your-builderly-domain}}/webhook/order',
     headers: {
-        'Authorization': 'Bearer ' + token
+        'X-API-KEY': api_key
     },
     json: true,
     body: webhook_order
